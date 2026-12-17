@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Seymour: Mornings among the Jesuits at Rome (1850)</title>
+  <link>https://recoveredpages.github.io/books/seymour.html</link>
+  <atom:link href="https://recoveredpages.github.io/audiobooks/seymour/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>M. Hobart Seymour, Mornings among the Jesuits at Rome (Dayton: B. F. Ells, 1850). Complete audiobook from Recovered Pages, one chapter per track, read by Thomas (synthetic voice). Public domain text.</description>
+  <language>en-gb</language>
+  <copyright>Public domain text (1850)</copyright>
+  <lastBuildDate>Thu, 17 Dec 2026 17:05:28 +0000</lastBuildDate>
+  <itunes:author>Recovered Pages</itunes:author>
+  <itunes:summary>M. Hobart Seymour, Mornings among the Jesuits at Rome (Dayton: B. F. Ells, 1850). Complete audiobook from Recovered Pages, one chapter per track, read by Thomas (synthetic voice). Public domain text.</itunes:summary>
+  <itunes:type>serial</itunes:type>
+  <itunes:image href="https://recoveredpages.github.io/audiobooks/seymour/cover-2400.jpg"/>
+  <image><url>https://recoveredpages.github.io/audiobooks/seymour/cover-2400.jpg</url><title>Seymour: Mornings among the Jesuits at Rome (1850)</title><link>https://recoveredpages.github.io/books/seymour.html</link></image>
+  <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Christianity"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <item>
+    <title>00. Opening</title>
+    <description>Opening</description>
+    <itunes:summary>Opening</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymour/00-opening.mp3" length="538755" type="audio/mpeg"/>
+    <guid isPermaLink="false">965f4347-c3d9-5f5a-9ef6-c2c6e2069c9e</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>0:00:19</itunes:duration>
+    <itunes:episode>0</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>01. Introduction</title>
+    <description>Introduction</description>
+    <itunes:summary>Introduction</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymour/01-introduction.mp3" length="3985256" type="audio/mpeg"/>
+    <guid isPermaLink="false">d4e7b2ec-15d7-5b6e-a11e-5b55a5b35cf0</guid>
+    <pubDate>Mon, 14 Dec 2026 01:00:00 +0000</pubDate>
+    <itunes:duration>0:09:53</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>02. Chapter I</title>
+    <description>Chapter I</description>
+    <itunes:summary>Chapter I</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymour/02-chapter-i.mp3" length="12685157" type="audio/mpeg"/>
+    <guid isPermaLink="false">60e77ad8-b4a6-5c33-8033-c2af10cdb054</guid>
+    <pubDate>Mon, 14 Dec 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>0:34:03</itunes:duration>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>03. Chapter II</title>
+    <description>Chapter II</description>
+    <itunes:summary>Chapter II</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymour/03-chapter-ii.mp3" length="14007366" type="audio/mpeg"/>
+    <guid isPermaLink="false">07301224-4ca7-5dbe-853f-ec9a4c47d74c</guid>
+    <pubDate>Mon, 14 Dec 2026 03:00:00 +0000</pubDate>
+    <itunes:duration>0:37:43</itunes:duration>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>04. Chapter III</title>
+    <description>Chapter III</description>
+    <itunes:summary>Chapter III</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymour/04-chapter-iii.mp3" length="18972055" type="audio/mpeg"/>
+    <guid isPermaLink="false">d0c19c1d-c7ee-5df5-87d4-280332e3cb24</guid>
+    <pubDate>Mon, 14 Dec 2026 04:00:00 +0000</pubDate>
+    <itunes:duration>0:51:31</itunes:duration>
+    <itunes:episode>4</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>05. Chapter IV</title>
+    <description>Chapter IV</description>
+    <itunes:summary>Chapter IV</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymour/05-chapter-iv.mp3" length="15102054" type="audio/mpeg"/>
+    <guid isPermaLink="false">b098f600-6dec-5cd4-a801-3b7c2af490a4</guid>
+    <pubDate>Mon, 14 Dec 2026 05:00:00 +0000</pubDate>
+    <itunes:duration>0:40:46</itunes:duration>
+    <itunes:episode>5</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>06. Chapter V</title>
+    <description>Chapter V</description>
+    <itunes:summary>Chapter V</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymour/06-chapter-v.mp3" length="11222837" type="audio/mpeg"/>
+    <guid isPermaLink="false">bae38b94-639f-509a-bea4-d00a78ce7399</guid>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+    <itunes:duration>0:29:59</itunes:duration>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>07. Chapter VI</title>
+    <description>Chapter VI</description>
+    <itunes:summary>Chapter VI</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymour/07-chapter-vi.mp3" length="14176710" type="audio/mpeg"/>
+    <guid isPermaLink="false">5fe05fc6-3ad1-59aa-8a6e-d2bcd2a829f7</guid>
+    <pubDate>Mon, 14 Dec 2026 07:00:00 +0000</pubDate>
+    <itunes:duration>0:38:12</itunes:duration>
+    <itunes:episode>7</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>08. Chapter VII</title>
+    <description>Chapter VII</description>
+    <itunes:summary>Chapter VII</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymour/08-chapter-vii.mp3" length="15961591" type="audio/mpeg"/>
+    <guid isPermaLink="false">e4c8fc63-e1ce-5124-b508-a9ef2db4985e</guid>
+    <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+    <itunes:duration>0:43:09</itunes:duration>
+    <itunes:episode>8</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>09. Chapter VIII</title>
+    <description>Chapter VIII</description>
+    <itunes:summary>Chapter VIII</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymour/09-chapter-viii.mp3" length="18935769" type="audio/mpeg"/>
+    <guid isPermaLink="false">67e337cb-90ca-5027-84f4-359099d125e9</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+    <itunes:duration>0:51:25</itunes:duration>
+    <itunes:episode>9</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>10. Note: Catacombs of St. Agnes</title>
+    <description>Note: Catacombs of St. Agnes</description>
+    <itunes:summary>Note: Catacombs of St. Agnes</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymour/10-note-catacombs-of-st-agnes.mp3" length="1769689" type="audio/mpeg"/>
+    <guid isPermaLink="false">b2d5a81e-a4f4-5f71-985c-46a9b7db415d</guid>
+    <pubDate>Mon, 14 Dec 2026 10:00:00 +0000</pubDate>
+    <itunes:duration>0:03:44</itunes:duration>
+    <itunes:episode>10</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>
