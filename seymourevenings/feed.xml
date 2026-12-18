@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Seymour: Evenings with the Romanists (1856)</title>
+  <link>https://recoveredpages.github.io/books/seymourevenings.html</link>
+  <atom:link href="https://recoveredpages.github.io/audiobooks/seymourevenings/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>M. Hobart Seymour, Evenings with the Romanists, with an Introductory Chapter on the Moral Results of the Romish System (New York: Robert Carter &amp; Brothers, 1856), with an Introductory Notice by Stephen H. Tyng. Complete audiobook from Recovered Pages, one chapter per track, read by Ryan (synthetic voice). Public domain text.</description>
+  <language>en-gb</language>
+  <copyright>Public domain text (1856)</copyright>
+  <lastBuildDate>Fri, 18 Dec 2026 23:03:21 +0000</lastBuildDate>
+  <itunes:author>Recovered Pages</itunes:author>
+  <itunes:summary>M. Hobart Seymour, Evenings with the Romanists, with an Introductory Chapter on the Moral Results of the Romish System (New York: Robert Carter &amp; Brothers, 1856), with an Introductory Notice by Stephen H. Tyng. Complete audiobook from Recovered Pages, one chapter per track, read by Ryan (synthetic voice). Public domain text.</itunes:summary>
+  <itunes:type>serial</itunes:type>
+  <itunes:image href="https://recoveredpages.github.io/audiobooks/seymourevenings/cover-2400.jpg"/>
+  <image><url>https://recoveredpages.github.io/audiobooks/seymourevenings/cover-2400.jpg</url><title>Seymour: Evenings with the Romanists (1856)</title><link>https://recoveredpages.github.io/books/seymourevenings.html</link></image>
+  <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Christianity"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <item>
+    <title>00. Title</title>
+    <description>Title</description>
+    <itunes:summary>Title</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/00-title.mp3" length="411084" type="audio/mpeg"/>
+    <guid isPermaLink="false">0ea12edc-3388-57ad-9b97-5be6c34ad4e8</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>0:00:31</itunes:duration>
+    <itunes:episode>0</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>01. Introductory Notice</title>
+    <description>Introductory Notice</description>
+    <itunes:summary>Introductory Notice</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/01-introductory-notice.mp3" length="2348762" type="audio/mpeg"/>
+    <guid isPermaLink="false">9e6e7d68-ba2b-5255-a435-d5887ea703a6</guid>
+    <pubDate>Thu, 17 Dec 2026 01:00:00 +0000</pubDate>
+    <itunes:duration>0:04:33</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>02. The Moral Results of the Romish System</title>
+    <description>The Moral Results of the Romish System</description>
+    <itunes:summary>The Moral Results of the Romish System</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/02-the-moral-results-of-the-romish-system.mp3" length="40608237" type="audio/mpeg"/>
+    <guid isPermaLink="false">5993a1de-06a9-5ebb-8880-08db09090e3c</guid>
+    <pubDate>Thu, 17 Dec 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>1:24:15</itunes:duration>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>03. The Reading of the Holy Scriptures</title>
+    <description>The Reading of the Holy Scriptures</description>
+    <itunes:summary>The Reading of the Holy Scriptures</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/03-the-reading-of-the-holy-scriptures.mp3" length="29532329" type="audio/mpeg"/>
+    <guid isPermaLink="false">3615353b-7d46-5800-b22a-f3ee27e9cf8f</guid>
+    <pubDate>Thu, 17 Dec 2026 03:00:00 +0000</pubDate>
+    <itunes:duration>1:01:11</itunes:duration>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>04. The Unity of the Church</title>
+    <description>The Unity of the Church</description>
+    <itunes:summary>The Unity of the Church</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/04-the-unity-of-the-church.mp3" length="21106398" type="audio/mpeg"/>
+    <guid isPermaLink="false">5219aa12-f3c1-5740-bb6e-5b21100577e4</guid>
+    <pubDate>Thu, 17 Dec 2026 04:00:00 +0000</pubDate>
+    <itunes:duration>0:43:38</itunes:duration>
+    <itunes:episode>4</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>05. The Holiness of the Church</title>
+    <description>The Holiness of the Church</description>
+    <itunes:summary>The Holiness of the Church</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/05-the-holiness-of-the-church.mp3" length="13720737" type="audio/mpeg"/>
+    <guid isPermaLink="false">a67c9d23-8e3c-5fbb-a691-22a9646919b3</guid>
+    <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
+    <itunes:duration>0:28:14</itunes:duration>
+    <itunes:episode>5</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>06. The Catholicity of the Church</title>
+    <description>The Catholicity of the Church</description>
+    <itunes:summary>The Catholicity of the Church</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/06-the-catholicity-of-the-church.mp3" length="11824356" type="audio/mpeg"/>
+    <guid isPermaLink="false">360f34e6-a20c-5680-86ac-0271a3d42cb8</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <itunes:duration>0:24:17</itunes:duration>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>07. Apostolicity of the Church</title>
+    <description>Apostolicity of the Church</description>
+    <itunes:summary>Apostolicity of the Church</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/07-apostolicity-of-the-church.mp3" length="9833313" type="audio/mpeg"/>
+    <guid isPermaLink="false">87e49c39-5ca3-5252-95f1-4ea0e54cacc8</guid>
+    <pubDate>Thu, 17 Dec 2026 07:00:00 +0000</pubDate>
+    <itunes:duration>0:20:08</itunes:duration>
+    <itunes:episode>7</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>08. Confession and Absolution</title>
+    <description>Confession and Absolution</description>
+    <itunes:summary>Confession and Absolution</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/08-confession-and-absolution.mp3" length="31779680" type="audio/mpeg"/>
+    <guid isPermaLink="false">93309f94-a61f-5bfd-84e9-18f0690eb1db</guid>
+    <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+    <itunes:duration>1:05:52</itunes:duration>
+    <itunes:episode>8</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>09. The Use of an Unknown Language in Public Worship</title>
+    <description>The Use of an Unknown Language in Public Worship</description>
+    <itunes:summary>The Use of an Unknown Language in Public Worship</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/09-the-use-of-an-unknown-language-in-public-worship.mp3" length="18908408" type="audio/mpeg"/>
+    <guid isPermaLink="false">b90cb55f-8b05-5cdc-8bdb-3b2bcb69208d</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <itunes:duration>0:39:03</itunes:duration>
+    <itunes:episode>9</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>10. Prayer to the Saints</title>
+    <description>Prayer to the Saints</description>
+    <itunes:summary>Prayer to the Saints</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/10-prayer-to-the-saints.mp3" length="21113500" type="audio/mpeg"/>
+    <guid isPermaLink="false">7c9ce90a-626b-5b2b-ab4a-56f50e6a1865</guid>
+    <pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
+    <itunes:duration>0:43:38</itunes:duration>
+    <itunes:episode>10</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>11. Invocation of Saints</title>
+    <description>Invocation of Saints</description>
+    <itunes:summary>Invocation of Saints</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/11-invocation-of-saints.mp3" length="19672732" type="audio/mpeg"/>
+    <guid isPermaLink="false">c474986e-9434-5fb7-a9da-83f7c634bcd7</guid>
+    <pubDate>Thu, 17 Dec 2026 11:00:00 +0000</pubDate>
+    <itunes:duration>0:40:38</itunes:duration>
+    <itunes:episode>11</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>12. The Worship of the Saints</title>
+    <description>The Worship of the Saints</description>
+    <itunes:summary>The Worship of the Saints</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/12-the-worship-of-the-saints.mp3" length="18842529" type="audio/mpeg"/>
+    <guid isPermaLink="false">832c1573-b9cf-55cd-b882-da092932b161</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>0:38:55</itunes:duration>
+    <itunes:episode>12</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>13. The Virgin Mary</title>
+    <description>The Virgin Mary</description>
+    <itunes:summary>The Virgin Mary</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/13-the-virgin-mary.mp3" length="29557271" type="audio/mpeg"/>
+    <guid isPermaLink="false">05ab5977-8ad5-5303-9af8-00653df596cd</guid>
+    <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
+    <itunes:duration>1:01:14</itunes:duration>
+    <itunes:episode>13</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>14. The Christian Priesthood</title>
+    <description>The Christian Priesthood</description>
+    <itunes:summary>The Christian Priesthood</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/14-the-christian-priesthood.mp3" length="13108832" type="audio/mpeg"/>
+    <guid isPermaLink="false">a0086ad2-2864-5473-88fc-2560398ca819</guid>
+    <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+    <itunes:duration>0:26:58</itunes:duration>
+    <itunes:episode>14</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>15. The Sacrifice of the Mass</title>
+    <description>The Sacrifice of the Mass</description>
+    <itunes:summary>The Sacrifice of the Mass</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/15-the-sacrifice-of-the-mass.mp3" length="20780385" type="audio/mpeg"/>
+    <guid isPermaLink="false">5e8a4e89-bf43-56db-8aac-4503c1fbb9e4</guid>
+    <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+    <itunes:duration>0:42:57</itunes:duration>
+    <itunes:episode>15</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>16. The Sixth Chapter of St. John</title>
+    <description>The Sixth Chapter of St. John</description>
+    <itunes:summary>The Sixth Chapter of St. John</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/16-the-sixth-chapter-of-st-john.mp3" length="15541477" type="audio/mpeg"/>
+    <guid isPermaLink="false">bd82c1cf-b292-5f32-8219-3daaeac637b3</guid>
+    <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
+    <itunes:duration>0:32:02</itunes:duration>
+    <itunes:episode>16</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>17. Transubstantiation, Part One</title>
+    <description>Transubstantiation, Part One</description>
+    <itunes:summary>Transubstantiation, Part One</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/17-transubstantiation-1.mp3" length="15304740" type="audio/mpeg"/>
+    <guid isPermaLink="false">4e3eb75a-d973-50ea-b5d6-1146d7c08ccb</guid>
+    <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+    <itunes:duration>0:31:32</itunes:duration>
+    <itunes:episode>17</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>18. Transubstantiation, Part Two</title>
+    <description>Transubstantiation, Part Two</description>
+    <itunes:summary>Transubstantiation, Part Two</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/18-transubstantiation-2.mp3" length="17565156" type="audio/mpeg"/>
+    <guid isPermaLink="false">99e4bf21-a1bc-50b8-a087-10a273f2de4a</guid>
+    <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+    <itunes:duration>0:36:15</itunes:duration>
+    <itunes:episode>18</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>19. Transubstantiation, Part Three</title>
+    <description>Transubstantiation, Part Three</description>
+    <itunes:summary>Transubstantiation, Part Three</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/19-transubstantiation-3.mp3" length="11416358" type="audio/mpeg"/>
+    <guid isPermaLink="false">43d84f6d-7c39-5456-9a90-39070a42dda3</guid>
+    <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+    <itunes:duration>0:23:26</itunes:duration>
+    <itunes:episode>19</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>20. Half-Communion</title>
+    <description>Half-Communion</description>
+    <itunes:summary>Half-Communion</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/20-half-communion.mp3" length="17076694" type="audio/mpeg"/>
+    <guid isPermaLink="false">832440e8-d695-5e07-b8f8-b63d3477ac4c</guid>
+    <pubDate>Thu, 17 Dec 2026 20:00:00 +0000</pubDate>
+    <itunes:duration>0:35:14</itunes:duration>
+    <itunes:episode>20</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>21. Purgatory, Part One</title>
+    <description>Purgatory, Part One</description>
+    <itunes:summary>Purgatory, Part One</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/21-purgatory-1.mp3" length="13963419" type="audio/mpeg"/>
+    <guid isPermaLink="false">a365a8d7-5575-5cbe-9c8d-769930f3aa12</guid>
+    <pubDate>Thu, 17 Dec 2026 21:00:00 +0000</pubDate>
+    <itunes:duration>0:28:45</itunes:duration>
+    <itunes:episode>21</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>22. Purgatory, Part Two</title>
+    <description>Purgatory, Part Two</description>
+    <itunes:summary>Purgatory, Part Two</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/22-purgatory-2.mp3" length="12661659" type="audio/mpeg"/>
+    <guid isPermaLink="false">f92764ce-f9b4-56e3-b48b-9dbd39bb7bf7</guid>
+    <pubDate>Thu, 17 Dec 2026 22:00:00 +0000</pubDate>
+    <itunes:duration>0:26:02</itunes:duration>
+    <itunes:episode>22</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>23. The Supremacy of the Church of Rome</title>
+    <description>The Supremacy of the Church of Rome</description>
+    <itunes:summary>The Supremacy of the Church of Rome</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/23-the-supremacy-of-the-church-of-rome.mp3" length="24675883" type="audio/mpeg"/>
+    <guid isPermaLink="false">77387682-a504-5a90-be73-633cb2034755</guid>
+    <pubDate>Thu, 17 Dec 2026 23:00:00 +0000</pubDate>
+    <itunes:duration>0:51:04</itunes:duration>
+    <itunes:episode>23</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>24. Infallibility of the Church</title>
+    <description>Infallibility of the Church</description>
+    <itunes:summary>Infallibility of the Church</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/24-infallibility-of-the-church.mp3" length="29153699" type="audio/mpeg"/>
+    <guid isPermaLink="false">f9d5d090-db64-5659-a779-9bdb8185409a</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>1:00:23</itunes:duration>
+    <itunes:episode>24</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>25. Appendix: The Antiquity of the Church</title>
+    <description>Appendix: The Antiquity of the Church</description>
+    <itunes:summary>Appendix: The Antiquity of the Church</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/seymourevenings/25-the-antiquity-of-the-church.mp3" length="17906733" type="audio/mpeg"/>
+    <guid isPermaLink="false">50d507af-7559-5dbd-807a-aff322048cd4</guid>
+    <pubDate>Fri, 18 Dec 2026 01:00:00 +0000</pubDate>
+    <itunes:duration>0:36:58</itunes:duration>
+    <itunes:episode>25</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>

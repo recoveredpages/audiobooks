@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Murray (Kirwan): Letters to the Right Rev. John Hughes (1855)</title>
+  <link>https://recoveredpages.github.io/books/murray.html</link>
+  <atom:link href="https://recoveredpages.github.io/audiobooks/murray/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Nicholas Murray (“Kirwan”), Letters to the Right Rev. John Hughes, Roman Catholic Bishop of New York (New York: Harper &amp; Brothers, 1855). Complete audiobook from Recovered Pages, one letter per track, read by Ryan (synthetic voice). Public domain text.</description>
+  <language>en-gb</language>
+  <copyright>Public domain text (1855)</copyright>
+  <lastBuildDate>Fri, 18 Dec 2026 23:03:19 +0000</lastBuildDate>
+  <itunes:author>Recovered Pages</itunes:author>
+  <itunes:summary>Nicholas Murray (“Kirwan”), Letters to the Right Rev. John Hughes, Roman Catholic Bishop of New York (New York: Harper &amp; Brothers, 1855). Complete audiobook from Recovered Pages, one letter per track, read by Ryan (synthetic voice). Public domain text.</itunes:summary>
+  <itunes:type>serial</itunes:type>
+  <itunes:image href="https://recoveredpages.github.io/audiobooks/murray/cover-2400.jpg"/>
+  <image><url>https://recoveredpages.github.io/audiobooks/murray/cover-2400.jpg</url><title>Murray (Kirwan): Letters to the Right Rev. John Hughes (1855)</title><link>https://recoveredpages.github.io/books/murray.html</link></image>
+  <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Christianity"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <item>
+    <title>00. Title and Dedication</title>
+    <description>Title and Dedication</description>
+    <itunes:summary>Title and Dedication</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/00-title.mp3" length="613464" type="audio/mpeg"/>
+    <guid isPermaLink="false">032c07bf-5d53-532f-9eb6-06f9f36a50c1</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>0:00:58</itunes:duration>
+    <itunes:episode>0</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>01. Preface to Harper's Edition</title>
+    <description>Preface to Harper's Edition</description>
+    <itunes:summary>Preface to Harper's Edition</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/01-preface.mp3" length="1450399" type="audio/mpeg"/>
+    <guid isPermaLink="false">229e2d14-1d79-55b1-97b5-331a7bb27461</guid>
+    <pubDate>Thu, 17 Dec 2026 01:00:00 +0000</pubDate>
+    <itunes:duration>0:02:43</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>02. Introductory Note to the First Series</title>
+    <description>Introductory Note to the First Series</description>
+    <itunes:summary>Introductory Note to the First Series</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/02-first-series-introductory-note.mp3" length="1093673" type="audio/mpeg"/>
+    <guid isPermaLink="false">ed9ed9b9-d9dc-5df5-b8ce-517e3adfce81</guid>
+    <pubDate>Thu, 17 Dec 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>0:01:58</itunes:duration>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>03. Letter Introductory: Romanism Not the Religion for America</title>
+    <description>Letter Introductory: Romanism Not the Religion for America</description>
+    <itunes:summary>Letter Introductory: Romanism Not the Religion for America</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/03-letter-introductory.mp3" length="18295166" type="audio/mpeg"/>
+    <guid isPermaLink="false">712c84cc-85af-5d6d-ad26-494ea189fef7</guid>
+    <pubDate>Thu, 17 Dec 2026 03:00:00 +0000</pubDate>
+    <itunes:duration>0:37:48</itunes:duration>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>04. First Series, Letter I: Introduction</title>
+    <description>First Series, Letter I: Introduction</description>
+    <itunes:summary>First Series, Letter I: Introduction</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/04-first-series-letter-01.mp3" length="3674344" type="audio/mpeg"/>
+    <guid isPermaLink="false">9dbadc17-0407-5d4a-8ba9-0ebb41f4c787</guid>
+    <pubDate>Thu, 17 Dec 2026 04:00:00 +0000</pubDate>
+    <itunes:duration>0:07:21</itunes:duration>
+    <itunes:episode>4</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>05. First Series, Letter II: Causes of early Misgivings; Priestly Miracles; Purgatory; Praying to Saints</title>
+    <description>First Series, Letter II: Causes of early Misgivings; Priestly Miracles; Purgatory; Praying to Saints</description>
+    <itunes:summary>First Series, Letter II: Causes of early Misgivings; Priestly Miracles; Purgatory; Praying to Saints</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/05-first-series-letter-02.mp3" length="5227112" type="audio/mpeg"/>
+    <guid isPermaLink="false">f5675042-d727-5a70-9eff-5ac7e5bd193d</guid>
+    <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
+    <itunes:duration>0:10:35</itunes:duration>
+    <itunes:episode>5</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>06. First Series, Letter III: Causes of early Misgivings continued; Confession; Holy Wells; Prohibiting the Bible; An…</title>
+    <description>First Series, Letter III: Causes of early Misgivings continued; Confession; Holy Wells; Prohibiting the Bible; An Incident</description>
+    <itunes:summary>First Series, Letter III: Causes of early Misgivings continued; Confession; Holy Wells; Prohibiting the Bible; An Incident</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/06-first-series-letter-03.mp3" length="9289086" type="audio/mpeg"/>
+    <guid isPermaLink="false">ca2ce94e-ee7b-560c-91e3-a408799d7a96</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <itunes:duration>0:19:03</itunes:duration>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>07. First Series, Letter IV: Transition from Popery to Infidelity; Inquiry awakened; Abstinence from Meats; The Mass;…</title>
+    <description>First Series, Letter IV: Transition from Popery to Infidelity; Inquiry awakened; Abstinence from Meats; The Mass; Confession; Transubstantiation; Religion vanishes</description>
+    <itunes:summary>First Series, Letter IV: Transition from Popery to Infidelity; Inquiry awakened; Abstinence from Meats; The Mass; Confession; Transubstantiation; Religion vanishes</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/07-first-series-letter-04.mp3" length="5671463" type="audio/mpeg"/>
+    <guid isPermaLink="false">5886500f-2848-59c6-aa94-2cfeaea1554d</guid>
+    <pubDate>Thu, 17 Dec 2026 07:00:00 +0000</pubDate>
+    <itunes:duration>0:11:30</itunes:duration>
+    <itunes:episode>7</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>08. First Series, Letter V: Popery makes the Masses superstitious, the intelligent Infidels; Who go to Confession?;…</title>
+    <description>First Series, Letter V: Popery makes the Masses superstitious, the intelligent Infidels; Who go to Confession?; Ireland; France; Other countries; Reasons why Popery debases; The Days of Popery numbered</description>
+    <itunes:summary>First Series, Letter V: Popery makes the Masses superstitious, the intelligent Infidels; Who go to Confession?; Ireland; France; Other countries; Reasons why Popery debases; The Days of Popery numbered</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/08-first-series-letter-05.mp3" length="5616781" type="audio/mpeg"/>
+    <guid isPermaLink="false">61f89891-bd65-54b1-9cfe-b93ec9935c9b</guid>
+    <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+    <itunes:duration>0:11:24</itunes:duration>
+    <itunes:episode>8</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>09. First Series, Letter VI: Popery has degraded Ireland; Evidences of its Degradation; Absenteeism; Sub-letting;…</title>
+    <description>First Series, Letter VI: Popery has degraded Ireland; Evidences of its Degradation; Absenteeism; Sub-letting; Tithes; The Priest's cry for Money</description>
+    <itunes:summary>First Series, Letter VI: Popery has degraded Ireland; Evidences of its Degradation; Absenteeism; Sub-letting; Tithes; The Priest's cry for Money</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/09-first-series-letter-06.mp3" length="5556245" type="audio/mpeg"/>
+    <guid isPermaLink="false">032e346e-8664-5b8c-a197-4afd0091857a</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <itunes:duration>0:11:16</itunes:duration>
+    <itunes:episode>9</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>10. First Series, Letter VII: Reasons for not returning to the Papal Church; Prohibition of the Scriptures; The Way and…</title>
+    <description>First Series, Letter VII: Reasons for not returning to the Papal Church; Prohibition of the Scriptures; The Way and Manner of Papal Worship; Ceremonial Law of Popery; Obstructions raised between God and the Soul</description>
+    <itunes:summary>First Series, Letter VII: Reasons for not returning to the Papal Church; Prohibition of the Scriptures; The Way and Manner of Papal Worship; Ceremonial Law of Popery; Obstructions raised between God and the Soul</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/10-first-series-letter-07.mp3" length="6261720" type="audio/mpeg"/>
+    <guid isPermaLink="false">f8e11015-8fd5-51fb-994b-d41afb75e005</guid>
+    <pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
+    <itunes:duration>0:12:44</itunes:duration>
+    <itunes:episode>10</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>11. First Series, Letter VIII: Farther Reasons for not returning to the Papal Church; Celibacy of the Clergy; Auricular…</title>
+    <description>First Series, Letter VIII: Farther Reasons for not returning to the Papal Church; Celibacy of the Clergy; Auricular Confessions; A call on Irish Papists to assert their Rights</description>
+    <itunes:summary>First Series, Letter VIII: Farther Reasons for not returning to the Papal Church; Celibacy of the Clergy; Auricular Confessions; A call on Irish Papists to assert their Rights</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/11-first-series-letter-08.mp3" length="6328116" type="audio/mpeg"/>
+    <guid isPermaLink="false">5b6cae89-3866-5c3e-a4d7-cda6602ab20a</guid>
+    <pubDate>Thu, 17 Dec 2026 11:00:00 +0000</pubDate>
+    <itunes:duration>0:12:53</itunes:duration>
+    <itunes:episode>11</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>12. First Series, Letter IX: Reasons which prevent me from returning to the Papal Church continued; Purgatory;…</title>
+    <description>First Series, Letter IX: Reasons which prevent me from returning to the Papal Church continued; Purgatory; Transubstantiation</description>
+    <itunes:summary>First Series, Letter IX: Reasons which prevent me from returning to the Papal Church continued; Purgatory; Transubstantiation</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/12-first-series-letter-09.mp3" length="6878722" type="audio/mpeg"/>
+    <guid isPermaLink="false">6c66ee1b-389a-5cab-ba0c-67e67fadcb21</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>0:14:01</itunes:duration>
+    <itunes:episode>12</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>13. First Series, Letter X: Is the Church of Rome a Church of Christ?</title>
+    <description>First Series, Letter X: Is the Church of Rome a Church of Christ?</description>
+    <itunes:summary>First Series, Letter X: Is the Church of Rome a Church of Christ?</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/13-first-series-letter-10.mp3" length="7834822" type="audio/mpeg"/>
+    <guid isPermaLink="false">94767deb-ab90-523a-b837-104e90ff16ad</guid>
+    <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
+    <itunes:duration>0:16:01</itunes:duration>
+    <itunes:episode>13</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>14. First Series, Letter XI: The Effects of Popery on Liberty, Knowledge, Happiness, true Religion</title>
+    <description>First Series, Letter XI: The Effects of Popery on Liberty, Knowledge, Happiness, true Religion</description>
+    <itunes:summary>First Series, Letter XI: The Effects of Popery on Liberty, Knowledge, Happiness, true Religion</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/14-first-series-letter-11.mp3" length="6176931" type="audio/mpeg"/>
+    <guid isPermaLink="false">062e5304-8b87-5c47-9d0f-0851b005b3fe</guid>
+    <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+    <itunes:duration>0:12:34</itunes:duration>
+    <itunes:episode>14</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>15. First Series, Letter XII: Conclusion of the whole matter</title>
+    <description>First Series, Letter XII: Conclusion of the whole matter</description>
+    <itunes:summary>First Series, Letter XII: Conclusion of the whole matter</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/15-first-series-letter-12.mp3" length="5571709" type="audio/mpeg"/>
+    <guid isPermaLink="false">9571823d-085b-5eab-b70c-f1bd822535da</guid>
+    <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+    <itunes:duration>0:11:18</itunes:duration>
+    <itunes:episode>15</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>16. Introduction to the Second Series</title>
+    <description>Introduction to the Second Series</description>
+    <itunes:summary>Introduction to the Second Series</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/16-second-series-introduction.mp3" length="2450918" type="audio/mpeg"/>
+    <guid isPermaLink="false">2be33619-641b-5e1c-a755-a9fe26615d46</guid>
+    <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
+    <itunes:duration>0:04:48</itunes:duration>
+    <itunes:episode>16</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>17. Second Series, Letter I: Reasons for this Second Series; Why addressed to Bishop Hughes; Evil days have come upon…</title>
+    <description>Second Series, Letter I: Reasons for this Second Series; Why addressed to Bishop Hughes; Evil days have come upon Popery</description>
+    <itunes:summary>Second Series, Letter I: Reasons for this Second Series; Why addressed to Bishop Hughes; Evil days have come upon Popery</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/17-second-series-letter-01.mp3" length="5141309" type="audio/mpeg"/>
+    <guid isPermaLink="false">fda8e587-51ea-5796-9405-cdd7e205eaad</guid>
+    <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+    <itunes:duration>0:10:24</itunes:duration>
+    <itunes:episode>17</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>18. Second Series, Letter II: Extreme Unction; Its Meaning; The way of administering it; James, v., 14, 15; It enriches…</title>
+    <description>Second Series, Letter II: Extreme Unction; Its Meaning; The way of administering it; James, v., 14, 15; It enriches the Church; An Incident</description>
+    <itunes:summary>Second Series, Letter II: Extreme Unction; Its Meaning; The way of administering it; James, v., 14, 15; It enriches the Church; An Incident</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/18-second-series-letter-02.mp3" length="6234768" type="audio/mpeg"/>
+    <guid isPermaLink="false">7b1a0f7f-9d23-5c3e-8c07-8e367e9e4b52</guid>
+    <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+    <itunes:duration>0:12:41</itunes:duration>
+    <itunes:episode>18</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>19. Second Series, Letter III: The pretended Sacrament of Penance described; No Scripture Warrant for it; Its…</title>
+    <description>Second Series, Letter III: The pretended Sacrament of Penance described; No Scripture Warrant for it; Its Absurdities; A personal Inquiry</description>
+    <itunes:summary>Second Series, Letter III: The pretended Sacrament of Penance described; No Scripture Warrant for it; Its Absurdities; A personal Inquiry</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/19-second-series-letter-03.mp3" length="7436110" type="audio/mpeg"/>
+    <guid isPermaLink="false">8a1fe655-b45a-5d26-89f6-6b2282c7ca63</guid>
+    <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+    <itunes:duration>0:15:11</itunes:duration>
+    <itunes:episode>19</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>20. Second Series, Letter IV: Miracles; Milner's Vindication; Many Examples; Legends of the Saints; A Miracle of my own…</title>
+    <description>Second Series, Letter IV: Miracles; Milner's Vindication; Many Examples; Legends of the Saints; A Miracle of my own working; Why so few Miracles since the Reformation</description>
+    <itunes:summary>Second Series, Letter IV: Miracles; Milner's Vindication; Many Examples; Legends of the Saints; A Miracle of my own working; Why so few Miracles since the Reformation</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/20-second-series-letter-04.mp3" length="7053675" type="audio/mpeg"/>
+    <guid isPermaLink="false">8303c28c-b6de-503e-b280-b30790300f13</guid>
+    <pubDate>Thu, 17 Dec 2026 20:00:00 +0000</pubDate>
+    <itunes:duration>0:14:23</itunes:duration>
+    <itunes:episode>20</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>21. Second Series, Letter V: Marks of the Papal being the true Church considered; Unity; Sanctity; Catholicity;…</title>
+    <description>Second Series, Letter V: Marks of the Papal being the true Church considered; Unity; Sanctity; Catholicity; Apostolicity; Infallibility</description>
+    <itunes:summary>Second Series, Letter V: Marks of the Papal being the true Church considered; Unity; Sanctity; Catholicity; Apostolicity; Infallibility</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/21-second-series-letter-05.mp3" length="7919948" type="audio/mpeg"/>
+    <guid isPermaLink="false">7a93af5d-0577-5d9c-b6ee-af6107f5564e</guid>
+    <pubDate>Thu, 17 Dec 2026 21:00:00 +0000</pubDate>
+    <itunes:duration>0:16:12</itunes:duration>
+    <itunes:episode>21</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>22. Second Series, Letter VI: Relics; Relics the Parent of Miracles; The Importance of Relics; Specimens of Relics; The…</title>
+    <description>Second Series, Letter VI: Relics; Relics the Parent of Miracles; The Importance of Relics; Specimens of Relics; The Abuses of Relics; Indulgences; To whom and by whom granted; Their fearful Effects</description>
+    <itunes:summary>Second Series, Letter VI: Relics; Relics the Parent of Miracles; The Importance of Relics; Specimens of Relics; The Abuses of Relics; Indulgences; To whom and by whom granted; Their fearful Effects</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/22-second-series-letter-06.mp3" length="7648330" type="audio/mpeg"/>
+    <guid isPermaLink="false">3b31863f-4caa-57b4-973d-d26d85da5e4f</guid>
+    <pubDate>Thu, 17 Dec 2026 22:00:00 +0000</pubDate>
+    <itunes:duration>0:15:38</itunes:duration>
+    <itunes:episode>22</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>23. Second Series, Letter VII: Unmeaningness of Romish Doctrines and Ceremonies; Baptism; The Mass; Penance; Extreme…</title>
+    <description>Second Series, Letter VII: Unmeaningness of Romish Doctrines and Ceremonies; Baptism; The Mass; Penance; Extreme Unction; Holy Water; Prayers to the Saints; Withholding the Scriptures</description>
+    <itunes:summary>Second Series, Letter VII: Unmeaningness of Romish Doctrines and Ceremonies; Baptism; The Mass; Penance; Extreme Unction; Holy Water; Prayers to the Saints; Withholding the Scriptures</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/23-second-series-letter-07.mp3" length="7389308" type="audio/mpeg"/>
+    <guid isPermaLink="false">6387450c-e64c-5e48-83ad-baf858b8321e</guid>
+    <pubDate>Thu, 17 Dec 2026 23:00:00 +0000</pubDate>
+    <itunes:duration>0:15:05</itunes:duration>
+    <itunes:episode>23</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>24. Second Series, Letter VIII: The Destiny of the Papacy; Its Growth; Its History not yet written; The Reformation;…</title>
+    <description>Second Series, Letter VIII: The Destiny of the Papacy; Its Growth; Its History not yet written; The Reformation; Reasons for the Extinction of Popery: 1. Incapable of Reformation; 2. Its Reformation impossible; 3. Opposed by the Intelligence of the World; 4. By its Piety; 5. The Causes which gave it Origin passing away; 6. Its Extinction ordained; 7. How it is to be done</description>
+    <itunes:summary>Second Series, Letter VIII: The Destiny of the Papacy; Its Growth; Its History not yet written; The Reformation; Reasons for the Extinction of Popery: 1. Incapable of Reformation; 2. Its Reformation impossible; 3. Opposed by the Intelligence of the World; 4. By its Piety; 5. The Causes which gave it Origin passing away; 6. Its Extinction ordained; 7. How it is to be done</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/24-second-series-letter-08.mp3" length="8035962" type="audio/mpeg"/>
+    <guid isPermaLink="false">ad71dbdd-537f-53a3-b72f-a24b0dab76ef</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>0:16:26</itunes:duration>
+    <itunes:episode>24</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>25. Second Series, Letter IX: To all, and especially to American, Roman Catholics:</title>
+    <description>Second Series, Letter IX: To all, and especially to American, Roman Catholics:</description>
+    <itunes:summary>Second Series, Letter IX: To all, and especially to American, Roman Catholics:</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/25-second-series-letter-09.mp3" length="7047059" type="audio/mpeg"/>
+    <guid isPermaLink="false">22ffba0a-b65c-5d10-a15e-3d07e51be5ad</guid>
+    <pubDate>Fri, 18 Dec 2026 01:00:00 +0000</pubDate>
+    <itunes:duration>0:14:22</itunes:duration>
+    <itunes:episode>25</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>26. Second Series, Letter X: Conclusion; The Indian Devotee; Faith in Christ saves; The dying Thief; Peter at the Feast…</title>
+    <description>Second Series, Letter X: Conclusion; The Indian Devotee; Faith in Christ saves; The dying Thief; Peter at the Feast of Pentecost; The Plan of Salvation; The Gospel and Papal Way of Salvation contrasted; A Call upon Irish Roman Catholics</description>
+    <itunes:summary>Second Series, Letter X: Conclusion; The Indian Devotee; Faith in Christ saves; The dying Thief; Peter at the Feast of Pentecost; The Plan of Salvation; The Gospel and Papal Way of Salvation contrasted; A Call upon Irish Roman Catholics</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/26-second-series-letter-10.mp3" length="7757617" type="audio/mpeg"/>
+    <guid isPermaLink="false">fe4570ab-bfb3-5314-bd89-7d34d840379f</guid>
+    <pubDate>Fri, 18 Dec 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>0:15:51</itunes:duration>
+    <itunes:episode>26</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>27. Third Series, Introductory Note</title>
+    <description>Third Series, Introductory Note</description>
+    <itunes:summary>Third Series, Introductory Note</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/27-third-series-introductory-note.mp3" length="1412964" type="audio/mpeg"/>
+    <guid isPermaLink="false">7e54ebdd-8675-5b81-948d-f073a6ad188e</guid>
+    <pubDate>Fri, 18 Dec 2026 03:00:00 +0000</pubDate>
+    <itunes:duration>0:02:38</itunes:duration>
+    <itunes:episode>27</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>28. Third Series, Letter I: Introduction; Free Discussion important; Bishop Hughes commencing answering before reading…</title>
+    <description>Third Series, Letter I: Introduction; Free Discussion important; Bishop Hughes commencing answering before reading Kirwan; Excuse for the Charge of Insincerity; Other Accounts settled; Controversy on Romanism among the People; Object of these Letters</description>
+    <itunes:summary>Third Series, Letter I: Introduction; Free Discussion important; Bishop Hughes commencing answering before reading Kirwan; Excuse for the Charge of Insincerity; Other Accounts settled; Controversy on Romanism among the People; Object of these Letters</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/28-third-series-letter-01.mp3" length="6990207" type="audio/mpeg"/>
+    <guid isPermaLink="false">ec293fe6-f982-50a8-b68b-0ebf3d08963b</guid>
+    <pubDate>Fri, 18 Dec 2026 04:00:00 +0000</pubDate>
+    <itunes:duration>0:14:15</itunes:duration>
+    <itunes:episode>28</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>29. Third Series, Letter II: Bishop Hughes's Letters characterized; Coolness of their Statements; Their Argument one…</title>
+    <description>Third Series, Letter II: Bishop Hughes's Letters characterized; Coolness of their Statements; Their Argument one enforcing Despotism; The Principle that the Bible has no Authority but what the Church gives it, and that it must be understood as the Church interprets it, examined</description>
+    <itunes:summary>Third Series, Letter II: Bishop Hughes's Letters characterized; Coolness of their Statements; Their Argument one enforcing Despotism; The Principle that the Bible has no Authority but what the Church gives it, and that it must be understood as the Church interprets it, examined</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/29-third-series-letter-02.mp3" length="6847771" type="audio/mpeg"/>
+    <guid isPermaLink="false">c08fc0c3-a00e-5bfb-9cf2-e8c17bea0622</guid>
+    <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+    <itunes:duration>0:13:57</itunes:duration>
+    <itunes:episode>29</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>30. Third Series, Letter III: Examination of Church Interpretation continued</title>
+    <description>Third Series, Letter III: Examination of Church Interpretation continued</description>
+    <itunes:summary>Third Series, Letter III: Examination of Church Interpretation continued</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/30-third-series-letter-03.mp3" length="6290765" type="audio/mpeg"/>
+    <guid isPermaLink="false">67ec279c-11a8-5eef-9825-cf88c2590dd1</guid>
+    <pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+    <itunes:duration>0:12:48</itunes:duration>
+    <itunes:episode>30</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>31. Third Series, Letter IV: Examination of Church Interpretation continued; Its destructive Consequences; It is a…</title>
+    <description>Third Series, Letter IV: Examination of Church Interpretation continued; Its destructive Consequences; It is a monstrous Assumption</description>
+    <itunes:summary>Third Series, Letter IV: Examination of Church Interpretation continued; Its destructive Consequences; It is a monstrous Assumption</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/31-third-series-letter-04.mp3" length="5948680" type="audio/mpeg"/>
+    <guid isPermaLink="false">4bad943e-69c3-5e3c-a065-54d2c81d8214</guid>
+    <pubDate>Fri, 18 Dec 2026 07:00:00 +0000</pubDate>
+    <itunes:duration>0:12:05</itunes:duration>
+    <itunes:episode>31</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>32. Third Series, Letter V: The Papal Church Theory; A Mistake in selecting Peter for the Tiara; The Prayer of Christ…</title>
+    <description>Third Series, Letter V: The Papal Church Theory; A Mistake in selecting Peter for the Tiara; The Prayer of Christ for Peter realized for him and all his Successors; The question, Was Peter Pope? examined</description>
+    <itunes:summary>Third Series, Letter V: The Papal Church Theory; A Mistake in selecting Peter for the Tiara; The Prayer of Christ for Peter realized for him and all his Successors; The question, Was Peter Pope? examined</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/32-third-series-letter-05.mp3" length="6943504" type="audio/mpeg"/>
+    <guid isPermaLink="false">31c937a4-dc4e-5030-85ea-f812de1ecc56</guid>
+    <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+    <itunes:duration>0:14:09</itunes:duration>
+    <itunes:episode>32</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>33. Third Series, Letter VI: Was Peter Pope?; Examination continued; But two Arguments that can not be answered;…</title>
+    <description>Third Series, Letter VI: Was Peter Pope?; Examination continued; But two Arguments that can not be answered; Tillotson's Opinion</description>
+    <itunes:summary>Third Series, Letter VI: Was Peter Pope?; Examination continued; But two Arguments that can not be answered; Tillotson's Opinion</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/33-third-series-letter-06.mp3" length="7139653" type="audio/mpeg"/>
+    <guid isPermaLink="false">db12b0a7-2446-568b-96d7-88627ff7c156</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <itunes:duration>0:14:34</itunes:duration>
+    <itunes:episode>33</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>34. Third Series, Letter VII: Papal Claim to Infallibility examined and refuted</title>
+    <description>Third Series, Letter VII: Papal Claim to Infallibility examined and refuted</description>
+    <itunes:summary>Third Series, Letter VII: Papal Claim to Infallibility examined and refuted</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/34-third-series-letter-07.mp3" length="6746384" type="audio/mpeg"/>
+    <guid isPermaLink="false">0abd0a48-3cba-570a-9780-5e9aa2a4e886</guid>
+    <pubDate>Fri, 18 Dec 2026 10:00:00 +0000</pubDate>
+    <itunes:duration>0:13:45</itunes:duration>
+    <itunes:episode>34</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>35. Third Series, Letter VIII: The Assertion that there are but two Principles, Authority and Reason, for the…</title>
+    <description>Third Series, Letter VIII: The Assertion that there are but two Principles, Authority and Reason, for the determining of the Meaning of Scripture, examined and confuted</description>
+    <itunes:summary>Third Series, Letter VIII: The Assertion that there are but two Principles, Authority and Reason, for the determining of the Meaning of Scripture, examined and confuted</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/35-third-series-letter-08.mp3" length="8302637" type="audio/mpeg"/>
+    <guid isPermaLink="false">926894ce-dd33-590f-9f3d-dde2ffe9c5a5</guid>
+    <pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
+    <itunes:duration>0:16:59</itunes:duration>
+    <itunes:episode>35</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>36. Third Series, Letter IX: The Bishop's six Letters to Kirwan reviewed</title>
+    <description>Third Series, Letter IX: The Bishop's six Letters to Kirwan reviewed</description>
+    <itunes:summary>Third Series, Letter IX: The Bishop's six Letters to Kirwan reviewed</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/36-third-series-letter-09.mp3" length="9865417" type="audio/mpeg"/>
+    <guid isPermaLink="false">cdd292f5-ea51-5239-b963-39581cce3c4f</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>0:20:15</itunes:duration>
+    <itunes:episode>36</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>37. Third Series, Letter X: An Appeal to all Roman Catholics</title>
+    <description>Third Series, Letter X: An Appeal to all Roman Catholics</description>
+    <itunes:summary>Third Series, Letter X: An Appeal to all Roman Catholics</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/37-third-series-letter-10.mp3" length="7607869" type="audio/mpeg"/>
+    <guid isPermaLink="false">871ca2a7-f036-51a2-9258-9af7679ec76b</guid>
+    <pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+    <itunes:duration>0:15:33</itunes:duration>
+    <itunes:episode>37</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>38. The Decline of Popery and Its Causes</title>
+    <description>The Decline of Popery and Its Causes</description>
+    <itunes:summary>The Decline of Popery and Its Causes</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/murray/38-decline-of-popery.mp3" length="30624041" type="audio/mpeg"/>
+    <guid isPermaLink="false">da9eee94-d93a-5050-81d4-63a883234ac6</guid>
+    <pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
+    <itunes:duration>1:03:30</itunes:duration>
+    <itunes:episode>38</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>
