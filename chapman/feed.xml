@@ -1,0 +1,535 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Chapman: A History of Spain (1918)</title>
+  <link>https://recoveredpages.github.io/books/chapman.html</link>
+  <atom:link href="https://recoveredpages.github.io/audiobooks/chapman/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Charles E. Chapman, A History of Spain, founded on the Historia de España y de la civilización española of Rafael Altamira (New York: The Macmillan Company, 1918), with an Introduction by Rafael Altamira. Complete audiobook from Recovered Pages, one chapter per track, read by Christopher (synthetic voice). Public domain text.</description>
+  <language>en-us</language>
+  <copyright>Public domain text (1918)</copyright>
+  <lastBuildDate>Sat, 19 Dec 2026 16:48:39 +0000</lastBuildDate>
+  <itunes:author>Recovered Pages</itunes:author>
+  <itunes:summary>Charles E. Chapman, A History of Spain, founded on the Historia de España y de la civilización española of Rafael Altamira (New York: The Macmillan Company, 1918), with an Introduction by Rafael Altamira. Complete audiobook from Recovered Pages, one chapter per track, read by Christopher (synthetic voice). Public domain text.</itunes:summary>
+  <itunes:type>serial</itunes:type>
+  <itunes:image href="https://recoveredpages.github.io/audiobooks/chapman/cover-2400.jpg"/>
+  <image><url>https://recoveredpages.github.io/audiobooks/chapman/cover-2400.jpg</url><title>Chapman: A History of Spain (1918)</title><link>https://recoveredpages.github.io/books/chapman.html</link></image>
+  <itunes:category text="History"/>
+  <itunes:explicit>false</itunes:explicit>
+  <item>
+    <title>00. Title and Dedication</title>
+    <description>Title and Dedication</description>
+    <itunes:summary>Title and Dedication</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/00-title.mp3" length="410434" type="audio/mpeg"/>
+    <guid isPermaLink="false">6734f37d-3f9d-5679-8009-5dbeea01428b</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>0:00:41</itunes:duration>
+    <itunes:episode>0</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>01. Preface</title>
+    <description>Preface</description>
+    <itunes:summary>Preface</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/01-preface.mp3" length="4095093" type="audio/mpeg"/>
+    <guid isPermaLink="false">2fc2ec8e-c669-5303-b476-fde44a2d00f3</guid>
+    <pubDate>Sat, 19 Dec 2026 01:00:00 +0000</pubDate>
+    <itunes:duration>0:08:22</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>02. Introduction by Rafael Altamira</title>
+    <description>Introduction by Rafael Altamira</description>
+    <itunes:summary>Introduction by Rafael Altamira</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/02-introduction-by-rafael-altamira.mp3" length="2865741" type="audio/mpeg"/>
+    <guid isPermaLink="false">705cbf09-c695-5486-852d-e3ad8273557c</guid>
+    <pubDate>Sat, 19 Dec 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>0:05:48</itunes:duration>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>03. Chapter I: The Influence of Geography on the History of Spain</title>
+    <description>Chapter I: The Influence of Geography on the History of Spain</description>
+    <itunes:summary>Chapter I: The Influence of Geography on the History of Spain</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/03-chapter-01.mp3" length="4303275" type="audio/mpeg"/>
+    <guid isPermaLink="false">f5e86968-464e-58f4-968c-d31b7e50fb57</guid>
+    <pubDate>Sat, 19 Dec 2026 03:00:00 +0000</pubDate>
+    <itunes:duration>0:08:48</itunes:duration>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>04. Chapter II: The Early Peoples, to 206 B.C.</title>
+    <description>Chapter II: The Early Peoples, to 206 B.C.</description>
+    <itunes:summary>Chapter II: The Early Peoples, to 206 B.C.</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/04-chapter-02.mp3" length="8180696" type="audio/mpeg"/>
+    <guid isPermaLink="false">a21c16f1-77b9-5682-9708-3f969e0dd8fb</guid>
+    <pubDate>Sat, 19 Dec 2026 04:00:00 +0000</pubDate>
+    <itunes:duration>0:16:52</itunes:duration>
+    <itunes:episode>4</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>05. Chapter III: Roman Spain, 206 B.C.-409 A.D.</title>
+    <description>Chapter III: Roman Spain, 206 B.C.-409 A.D.</description>
+    <itunes:summary>Chapter III: Roman Spain, 206 B.C.-409 A.D.</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/05-chapter-03.mp3" length="10827033" type="audio/mpeg"/>
+    <guid isPermaLink="false">b640fd3a-48b5-5fcd-9107-67b9c35e31e6</guid>
+    <pubDate>Sat, 19 Dec 2026 05:00:00 +0000</pubDate>
+    <itunes:duration>0:22:23</itunes:duration>
+    <itunes:episode>5</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>06. Chapter IV: Visigothic Spain, 409-713</title>
+    <description>Chapter IV: Visigothic Spain, 409-713</description>
+    <itunes:summary>Chapter IV: Visigothic Spain, 409-713</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/06-chapter-04.mp3" length="11786835" type="audio/mpeg"/>
+    <guid isPermaLink="false">bcb8732b-8403-5b60-895d-4ca056d49939</guid>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+    <itunes:duration>0:24:23</itunes:duration>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>07. Chapter V: Moslem Spain, 711-1031</title>
+    <description>Chapter V: Moslem Spain, 711-1031</description>
+    <itunes:summary>Chapter V: Moslem Spain, 711-1031</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/07-chapter-05.mp3" length="15175247" type="audio/mpeg"/>
+    <guid isPermaLink="false">b2f4c4cd-6320-5fe9-aa81-8c410db8d277</guid>
+    <pubDate>Sat, 19 Dec 2026 07:00:00 +0000</pubDate>
+    <itunes:duration>0:31:27</itunes:duration>
+    <itunes:episode>7</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>08. Chapter VI: Christian Spain in the Moslem Period, 711-1035</title>
+    <description>Chapter VI: Christian Spain in the Moslem Period, 711-1035</description>
+    <itunes:summary>Chapter VI: Christian Spain in the Moslem Period, 711-1035</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/08-chapter-06.mp3" length="14739240" type="audio/mpeg"/>
+    <guid isPermaLink="false">9a703545-28eb-5f25-a03b-343cf0e444ad</guid>
+    <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+    <itunes:duration>0:30:32</itunes:duration>
+    <itunes:episode>8</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>09. Chapter VII: Era of the Spanish Crusades, 1031-1276</title>
+    <description>Chapter VII: Era of the Spanish Crusades, 1031-1276</description>
+    <itunes:summary>Chapter VII: Era of the Spanish Crusades, 1031-1276</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/09-chapter-07.mp3" length="16347042" type="audio/mpeg"/>
+    <guid isPermaLink="false">2b5e7c1e-a81e-5479-9919-f22a8f54fb00</guid>
+    <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
+    <itunes:duration>0:33:53</itunes:duration>
+    <itunes:episode>9</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>10. Chapter VIII: Social and Political Organization in Spain, 1031-1276</title>
+    <description>Chapter VIII: Social and Political Organization in Spain, 1031-1276</description>
+    <itunes:summary>Chapter VIII: Social and Political Organization in Spain, 1031-1276</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/10-chapter-08.mp3" length="18071794" type="audio/mpeg"/>
+    <guid isPermaLink="false">213621f3-4248-5bd7-80c2-ecd9ab5c881c</guid>
+    <pubDate>Sat, 19 Dec 2026 10:00:00 +0000</pubDate>
+    <itunes:duration>0:37:29</itunes:duration>
+    <itunes:episode>10</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>11. Chapter IX: Material and Intellectual Progress in Spain, 1031-1276</title>
+    <description>Chapter IX: Material and Intellectual Progress in Spain, 1031-1276</description>
+    <itunes:summary>Chapter IX: Material and Intellectual Progress in Spain, 1031-1276</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/11-chapter-09.mp3" length="9926193" type="audio/mpeg"/>
+    <guid isPermaLink="false">ee3bb52a-81f1-568f-8015-0f1b7f1abc0b</guid>
+    <pubDate>Sat, 19 Dec 2026 11:00:00 +0000</pubDate>
+    <itunes:duration>0:20:30</itunes:duration>
+    <itunes:episode>11</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>12. Chapter X: Development Toward National Unity: Castile, 1252-1479</title>
+    <description>Chapter X: Development Toward National Unity: Castile, 1252-1479</description>
+    <itunes:summary>Chapter X: Development Toward National Unity: Castile, 1252-1479</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/12-chapter-10.mp3" length="14160367" type="audio/mpeg"/>
+    <guid isPermaLink="false">32c4260d-d386-572b-884a-058d2f9bc5ec</guid>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>0:29:20</itunes:duration>
+    <itunes:episode>12</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>13. Chapter XI: Development Toward National Unity: Aragon, 1276-1479</title>
+    <description>Chapter XI: Development Toward National Unity: Aragon, 1276-1479</description>
+    <itunes:summary>Chapter XI: Development Toward National Unity: Aragon, 1276-1479</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/13-chapter-11.mp3" length="11208367" type="audio/mpeg"/>
+    <guid isPermaLink="false">22cc6788-878c-5881-bc70-c82bc61614b9</guid>
+    <pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
+    <itunes:duration>0:23:11</itunes:duration>
+    <itunes:episode>13</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>14. Chapter XII: Social Organization in Spain, 1252-1479</title>
+    <description>Chapter XII: Social Organization in Spain, 1252-1479</description>
+    <itunes:summary>Chapter XII: Social Organization in Spain, 1252-1479</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/14-chapter-12.mp3" length="14266723" type="audio/mpeg"/>
+    <guid isPermaLink="false">eb53b3a9-2be7-52a1-9b05-2a6bb7290267</guid>
+    <pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
+    <itunes:duration>0:29:33</itunes:duration>
+    <itunes:episode>14</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>15. Chapter XIII: The Castilian State, 1252-1479</title>
+    <description>Chapter XIII: The Castilian State, 1252-1479</description>
+    <itunes:summary>Chapter XIII: The Castilian State, 1252-1479</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/15-chapter-13.mp3" length="15263195" type="audio/mpeg"/>
+    <guid isPermaLink="false">19928a6b-4d1a-5d2a-be4d-1e29c5a6871c</guid>
+    <pubDate>Sat, 19 Dec 2026 15:00:00 +0000</pubDate>
+    <itunes:duration>0:31:38</itunes:duration>
+    <itunes:episode>15</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>16. Chapter XIV: The Aragonese State, 1276-1479</title>
+    <description>Chapter XIV: The Aragonese State, 1276-1479</description>
+    <itunes:summary>Chapter XIV: The Aragonese State, 1276-1479</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/16-chapter-14.mp3" length="8287834" type="audio/mpeg"/>
+    <guid isPermaLink="false">ea76696a-f38a-53e2-b865-c50c14fb36d8</guid>
+    <pubDate>Sat, 19 Dec 2026 16:00:00 +0000</pubDate>
+    <itunes:duration>0:17:06</itunes:duration>
+    <itunes:episode>16</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>17. Chapter XV: Economic Organization in Spain, 1252-1479</title>
+    <description>Chapter XV: Economic Organization in Spain, 1252-1479</description>
+    <itunes:summary>Chapter XV: Economic Organization in Spain, 1252-1479</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/17-chapter-15.mp3" length="6224036" type="audio/mpeg"/>
+    <guid isPermaLink="false">29d280c1-5f1d-5484-bf10-7d50e9ab867d</guid>
+    <pubDate>Sat, 19 Dec 2026 17:00:00 +0000</pubDate>
+    <itunes:duration>0:12:48</itunes:duration>
+    <itunes:episode>17</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>18. Chapter XVI: Intellectual Progress in Spain, 1252-1479</title>
+    <description>Chapter XVI: Intellectual Progress in Spain, 1252-1479</description>
+    <itunes:summary>Chapter XVI: Intellectual Progress in Spain, 1252-1479</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/18-chapter-16.mp3" length="12498981" type="audio/mpeg"/>
+    <guid isPermaLink="false">d4c0ee96-fdd0-5377-a987-18741ff7cfdc</guid>
+    <pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
+    <itunes:duration>0:25:52</itunes:duration>
+    <itunes:episode>18</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>19. Chapter XVII: Institutions of Outlying Hispanic States, 1252-1479</title>
+    <description>Chapter XVII: Institutions of Outlying Hispanic States, 1252-1479</description>
+    <itunes:summary>Chapter XVII: Institutions of Outlying Hispanic States, 1252-1479</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/19-chapter-17.mp3" length="10067696" type="audio/mpeg"/>
+    <guid isPermaLink="false">ea2ccf66-b48f-5fa6-80a9-1ace7b6e4451</guid>
+    <pubDate>Sat, 19 Dec 2026 19:00:00 +0000</pubDate>
+    <itunes:duration>0:20:48</itunes:duration>
+    <itunes:episode>19</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>20. Chapter XVIII: Era of the Catholic Kings, 1479-1517</title>
+    <description>Chapter XVIII: Era of the Catholic Kings, 1479-1517</description>
+    <itunes:summary>Chapter XVIII: Era of the Catholic Kings, 1479-1517</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/20-chapter-18.mp3" length="7515810" type="audio/mpeg"/>
+    <guid isPermaLink="false">69da9468-dc14-5368-b4b5-3fe2552ac94f</guid>
+    <pubDate>Sat, 19 Dec 2026 20:00:00 +0000</pubDate>
+    <itunes:duration>0:15:29</itunes:duration>
+    <itunes:episode>20</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>21. Chapter XIX: Social Reforms, 1479-1517</title>
+    <description>Chapter XIX: Social Reforms, 1479-1517</description>
+    <itunes:summary>Chapter XIX: Social Reforms, 1479-1517</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/21-chapter-19.mp3" length="9049877" type="audio/mpeg"/>
+    <guid isPermaLink="false">312ba00e-b3d9-5ad6-8b7e-fe6a4a3a608b</guid>
+    <pubDate>Sat, 19 Dec 2026 21:00:00 +0000</pubDate>
+    <itunes:duration>0:18:41</itunes:duration>
+    <itunes:episode>21</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>22. Chapter XX: Political Reforms, 1479-1517</title>
+    <description>Chapter XX: Political Reforms, 1479-1517</description>
+    <itunes:summary>Chapter XX: Political Reforms, 1479-1517</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/22-chapter-20.mp3" length="9112279" type="audio/mpeg"/>
+    <guid isPermaLink="false">d59d23b2-06a3-5176-a78d-5fa5568616ee</guid>
+    <pubDate>Sat, 19 Dec 2026 22:00:00 +0000</pubDate>
+    <itunes:duration>0:18:49</itunes:duration>
+    <itunes:episode>22</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>23. Chapter XXI: Material and Intellectual Progress, 1479-1517</title>
+    <description>Chapter XXI: Material and Intellectual Progress, 1479-1517</description>
+    <itunes:summary>Chapter XXI: Material and Intellectual Progress, 1479-1517</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/23-chapter-21.mp3" length="5594665" type="audio/mpeg"/>
+    <guid isPermaLink="false">f917b408-70b7-50db-b0e9-1fdce7e9038e</guid>
+    <pubDate>Sat, 19 Dec 2026 23:00:00 +0000</pubDate>
+    <itunes:duration>0:11:29</itunes:duration>
+    <itunes:episode>23</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>24. Chapter XXII: Charles I of Spain, 1516-1556</title>
+    <description>Chapter XXII: Charles I of Spain, 1516-1556</description>
+    <itunes:summary>Chapter XXII: Charles I of Spain, 1516-1556</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/24-chapter-22.mp3" length="11951386" type="audio/mpeg"/>
+    <guid isPermaLink="false">89744ed3-7062-5ae6-b85e-8c559397a096</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>0:24:44</itunes:duration>
+    <itunes:episode>24</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>25. Chapter XXIII: The Reign of Philip II, 1556-1598</title>
+    <description>Chapter XXIII: The Reign of Philip II, 1556-1598</description>
+    <itunes:summary>Chapter XXIII: The Reign of Philip II, 1556-1598</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/25-chapter-23.mp3" length="12205983" type="audio/mpeg"/>
+    <guid isPermaLink="false">73eba402-ba27-5013-bac1-7a2704e07103</guid>
+    <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
+    <itunes:duration>0:25:15</itunes:duration>
+    <itunes:episode>25</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>26. Chapter XXIV: A Century of Decline, 1598-1700</title>
+    <description>Chapter XXIV: A Century of Decline, 1598-1700</description>
+    <itunes:summary>Chapter XXIV: A Century of Decline, 1598-1700</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/26-chapter-24.mp3" length="14624604" type="audio/mpeg"/>
+    <guid isPermaLink="false">7bc50850-ebad-5bc5-98b8-ebb42828b613</guid>
+    <pubDate>Sun, 20 Dec 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>0:30:18</itunes:duration>
+    <itunes:episode>26</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>27. Chapter XXV: Social Developments, 1516-1700</title>
+    <description>Chapter XXV: Social Developments, 1516-1700</description>
+    <itunes:summary>Chapter XXV: Social Developments, 1516-1700</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/27-chapter-25.mp3" length="16219162" type="audio/mpeg"/>
+    <guid isPermaLink="false">df55ad1b-e358-5a60-a73b-c996bfa751e9</guid>
+    <pubDate>Sun, 20 Dec 2026 03:00:00 +0000</pubDate>
+    <itunes:duration>0:33:37</itunes:duration>
+    <itunes:episode>27</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>28. Chapter XXVI: Political Institutions, 1516-1700</title>
+    <description>Chapter XXVI: Political Institutions, 1516-1700</description>
+    <itunes:summary>Chapter XXVI: Political Institutions, 1516-1700</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/28-chapter-26.mp3" length="16716638" type="audio/mpeg"/>
+    <guid isPermaLink="false">fb9b263e-6412-5eda-9639-f522a98d0b1e</guid>
+    <pubDate>Sun, 20 Dec 2026 04:00:00 +0000</pubDate>
+    <itunes:duration>0:34:39</itunes:duration>
+    <itunes:episode>28</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>29. Chapter XXVII: Religion and the Church, 1516-1700</title>
+    <description>Chapter XXVII: Religion and the Church, 1516-1700</description>
+    <itunes:summary>Chapter XXVII: Religion and the Church, 1516-1700</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/29-chapter-27.mp3" length="20897824" type="audio/mpeg"/>
+    <guid isPermaLink="false">7cd06c22-5a6d-557d-80c4-e90494122e4e</guid>
+    <pubDate>Sun, 20 Dec 2026 05:00:00 +0000</pubDate>
+    <itunes:duration>0:43:22</itunes:duration>
+    <itunes:episode>29</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>30. Chapter XXVIII: Economic Factors, 1516-1700</title>
+    <description>Chapter XXVIII: Economic Factors, 1516-1700</description>
+    <itunes:summary>Chapter XXVIII: Economic Factors, 1516-1700</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/30-chapter-28.mp3" length="14129434" type="audio/mpeg"/>
+    <guid isPermaLink="false">713e34db-62ae-5d16-b362-1ca9acd871c8</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <itunes:duration>0:29:16</itunes:duration>
+    <itunes:episode>30</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>31. Chapter XXIX: The Golden Age: Education, Philosophy, History, and Science, 1516-1700</title>
+    <description>Chapter XXIX: The Golden Age: Education, Philosophy, History, and Science, 1516-1700</description>
+    <itunes:summary>Chapter XXIX: The Golden Age: Education, Philosophy, History, and Science, 1516-1700</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/31-chapter-29.mp3" length="14100291" type="audio/mpeg"/>
+    <guid isPermaLink="false">a714b8fa-0a63-53ed-a36d-0a3c038facbf</guid>
+    <pubDate>Sun, 20 Dec 2026 07:00:00 +0000</pubDate>
+    <itunes:duration>0:29:12</itunes:duration>
+    <itunes:episode>31</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>32. Chapter XXX: The Golden Age: Literature and Art, 1516-1700</title>
+    <description>Chapter XXX: The Golden Age: Literature and Art, 1516-1700</description>
+    <itunes:summary>Chapter XXX: The Golden Age: Literature and Art, 1516-1700</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/32-chapter-30.mp3" length="17278633" type="audio/mpeg"/>
+    <guid isPermaLink="false">5cfbe7b9-acc1-5fc0-9eb6-a5e255559129</guid>
+    <pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+    <itunes:duration>0:35:50</itunes:duration>
+    <itunes:episode>32</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>33. Chapter XXXI: The Early Bourbons, 1700-1759</title>
+    <description>Chapter XXXI: The Early Bourbons, 1700-1759</description>
+    <itunes:summary>Chapter XXXI: The Early Bourbons, 1700-1759</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/33-chapter-31.mp3" length="15539098" type="audio/mpeg"/>
+    <guid isPermaLink="false">da8f083c-aeba-50b4-b665-f0a9f8e282b3</guid>
+    <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+    <itunes:duration>0:32:12</itunes:duration>
+    <itunes:episode>33</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>34. Chapter XXXII: Charles III and England, 1759-1788</title>
+    <description>Chapter XXXII: Charles III and England, 1759-1788</description>
+    <itunes:summary>Chapter XXXII: Charles III and England, 1759-1788</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/34-chapter-32.mp3" length="15551392" type="audio/mpeg"/>
+    <guid isPermaLink="false">83fffc43-74b9-5bb1-a8ad-53d68aca4115</guid>
+    <pubDate>Sun, 20 Dec 2026 10:00:00 +0000</pubDate>
+    <itunes:duration>0:32:14</itunes:duration>
+    <itunes:episode>34</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>35. Chapter XXXIII: Charles IV and France, 1788-1808</title>
+    <description>Chapter XXXIII: Charles IV and France, 1788-1808</description>
+    <itunes:summary>Chapter XXXIII: Charles IV and France, 1788-1808</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/35-chapter-33.mp3" length="12411999" type="audio/mpeg"/>
+    <guid isPermaLink="false">2ec1a0da-3692-5f1b-adc1-de4185e21b1e</guid>
+    <pubDate>Sun, 20 Dec 2026 11:00:00 +0000</pubDate>
+    <itunes:duration>0:25:41</itunes:duration>
+    <itunes:episode>35</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>36. Chapter XXXIV: Spanish Society, 1700-1808</title>
+    <description>Chapter XXXIV: Spanish Society, 1700-1808</description>
+    <itunes:summary>Chapter XXXIV: Spanish Society, 1700-1808</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/36-chapter-34.mp3" length="14993624" type="audio/mpeg"/>
+    <guid isPermaLink="false">c6c73b23-7641-564a-a041-cf716d8a7631</guid>
+    <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>0:31:04</itunes:duration>
+    <itunes:episode>36</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>37. Chapter XXXV: Political Institutions, 1700-1808</title>
+    <description>Chapter XXXV: Political Institutions, 1700-1808</description>
+    <itunes:summary>Chapter XXXV: Political Institutions, 1700-1808</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/37-chapter-35.mp3" length="19068830" type="audio/mpeg"/>
+    <guid isPermaLink="false">2f7fab8b-aa03-5e08-83b2-516e9292b468</guid>
+    <pubDate>Sun, 20 Dec 2026 13:00:00 +0000</pubDate>
+    <itunes:duration>0:39:33</itunes:duration>
+    <itunes:episode>37</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>38. Chapter XXXVI: State and Church, 1700-1808</title>
+    <description>Chapter XXXVI: State and Church, 1700-1808</description>
+    <itunes:summary>Chapter XXXVI: State and Church, 1700-1808</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/38-chapter-36.mp3" length="15196377" type="audio/mpeg"/>
+    <guid isPermaLink="false">8d2aac90-80bf-5a94-accf-3495a139a572</guid>
+    <pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
+    <itunes:duration>0:31:29</itunes:duration>
+    <itunes:episode>38</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>39. Chapter XXXVII: Economic Reforms, 1700-1808</title>
+    <description>Chapter XXXVII: Economic Reforms, 1700-1808</description>
+    <itunes:summary>Chapter XXXVII: Economic Reforms, 1700-1808</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/39-chapter-37.mp3" length="15076186" type="audio/mpeg"/>
+    <guid isPermaLink="false">f44ce9fc-f90d-5297-b174-38b92238172a</guid>
+    <pubDate>Sun, 20 Dec 2026 15:00:00 +0000</pubDate>
+    <itunes:duration>0:31:14</itunes:duration>
+    <itunes:episode>39</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>40. Chapter XXXVIII: Intellectual Activities, 1700-1808</title>
+    <description>Chapter XXXVIII: Intellectual Activities, 1700-1808</description>
+    <itunes:summary>Chapter XXXVIII: Intellectual Activities, 1700-1808</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/40-chapter-38.mp3" length="17659938" type="audio/mpeg"/>
+    <guid isPermaLink="false">ab7b79f1-e82b-570e-a494-2fc63343cbdd</guid>
+    <pubDate>Sun, 20 Dec 2026 16:00:00 +0000</pubDate>
+    <itunes:duration>0:36:37</itunes:duration>
+    <itunes:episode>40</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>41. Chapter XXXIX: The Growth of Liberalism, 1808-1898</title>
+    <description>Chapter XXXIX: The Growth of Liberalism, 1808-1898</description>
+    <itunes:summary>Chapter XXXIX: The Growth of Liberalism, 1808-1898</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/41-chapter-39.mp3" length="20735585" type="audio/mpeg"/>
+    <guid isPermaLink="false">0eaa46f4-1560-5617-b2db-ff27c4054750</guid>
+    <pubDate>Sun, 20 Dec 2026 17:00:00 +0000</pubDate>
+    <itunes:duration>0:43:02</itunes:duration>
+    <itunes:episode>41</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>42. Chapter XL: The Dawn of a New Day, 1898-1917</title>
+    <description>Chapter XL: The Dawn of a New Day, 1898-1917</description>
+    <itunes:summary>Chapter XL: The Dawn of a New Day, 1898-1917</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/chapman/42-chapter-40.mp3" length="18679835" type="audio/mpeg"/>
+    <guid isPermaLink="false">f983d7ab-8d5f-5083-b376-ad3dc1da0026</guid>
+    <pubDate>Sun, 20 Dec 2026 18:00:00 +0000</pubDate>
+    <itunes:duration>0:38:45</itunes:duration>
+    <itunes:episode>42</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>
