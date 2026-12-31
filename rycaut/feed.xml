@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Rycaut: A Continuation of the Lives of the Popes (1685)</title>
+  <link>https://recoveredpages.github.io/books/rycaut.html</link>
+  <atom:link href="https://recoveredpages.github.io/audiobooks/rycaut/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Sir Paul Rycaut, A Continuation of the Lives of the Popes, From the time of Sixtus IV to Innocent XI (London, 1685), continuing Platina's Lives: To the Reader, An Introduction to the Following History, and the lives of the popes from Sixtus IV to Innocent XI. Audiobook, one section or papal life per episode, read by Christopher (synthetic voice) for Recovered Pages. Footnotes and editorial apparatus omitted. Public domain text.</description>
+  <language>en-us</language>
+  <copyright>Public domain text (1685)</copyright>
+  <lastBuildDate>Thu, 31 Dec 2026 14:35:10 +0000</lastBuildDate>
+  <itunes:author>Recovered Pages</itunes:author>
+  <itunes:summary>Sir Paul Rycaut, A Continuation of the Lives of the Popes, From the time of Sixtus IV to Innocent XI (London, 1685), continuing Platina's Lives: To the Reader, An Introduction to the Following History, and the lives of the popes from Sixtus IV to Innocent XI. Audiobook, one section or papal life per episode, read by Christopher (synthetic voice) for Recovered Pages. Footnotes and editorial apparatus omitted. Public domain text.</itunes:summary>
+  <itunes:type>serial</itunes:type>
+  <itunes:image href="https://recoveredpages.github.io/audiobooks/rycaut/cover-2400.jpg"/>
+  <image><url>https://recoveredpages.github.io/audiobooks/rycaut/cover-2400.jpg</url><title>Rycaut: A Continuation of the Lives of the Popes (1685)</title><link>https://recoveredpages.github.io/books/rycaut.html</link></image>
+  <itunes:category text="History"/>
+  <itunes:explicit>false</itunes:explicit>
+  <item>
+    <title>00. To the Reader</title>
+    <description>To the Reader</description>
+    <itunes:summary>To the Reader</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/00-to-the-reader.mp3" length="1282430" type="audio/mpeg"/>
+    <guid isPermaLink="false">de4387d4-9418-56e0-953f-237dff70c081</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>0:02:16</itunes:duration>
+    <itunes:episode>0</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>01. An Introduction to the Following History</title>
+    <description>An Introduction to the Following History</description>
+    <itunes:summary>An Introduction to the Following History</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/01-an-introduction-to-the-following-history.mp3" length="25924697" type="audio/mpeg"/>
+    <guid isPermaLink="false">95e5f25c-7f83-5c18-aed7-9a1150637004</guid>
+    <pubDate>Mon, 28 Dec 2026 01:00:00 +0000</pubDate>
+    <itunes:duration>0:53:37</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>02. Sixtus the Fourth</title>
+    <description>Sixtus the Fourth</description>
+    <itunes:summary>Sixtus the Fourth</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/02-sixtus-the-fourth.mp3" length="12129090" type="audio/mpeg"/>
+    <guid isPermaLink="false">9906201f-d1cf-5bd6-a5be-1d9de41a6c10</guid>
+    <pubDate>Mon, 28 Dec 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>0:24:52</itunes:duration>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>03. Innocent the Eighth</title>
+    <description>Innocent the Eighth</description>
+    <itunes:summary>Innocent the Eighth</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/03-innocent-the-eighth.mp3" length="5386244" type="audio/mpeg"/>
+    <guid isPermaLink="false">41e38220-7a4b-5b10-b8f8-ea7e7303541c</guid>
+    <pubDate>Mon, 28 Dec 2026 03:00:00 +0000</pubDate>
+    <itunes:duration>0:10:49</itunes:duration>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>04. Alexander the Sixth</title>
+    <description>Alexander the Sixth</description>
+    <itunes:summary>Alexander the Sixth</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/04-alexander-the-sixth.mp3" length="11891012" type="audio/mpeg"/>
+    <guid isPermaLink="false">7fb686a9-75ee-54c3-b197-389400446767</guid>
+    <pubDate>Mon, 28 Dec 2026 04:00:00 +0000</pubDate>
+    <itunes:duration>0:24:23</itunes:duration>
+    <itunes:episode>4</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>05. Pius the Third</title>
+    <description>Pius the Third</description>
+    <itunes:summary>Pius the Third</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/05-pius-the-third.mp3" length="2620479" type="audio/mpeg"/>
+    <guid isPermaLink="false">b3250083-5bf3-5ab3-8fbb-6b7a3ddbf36e</guid>
+    <pubDate>Mon, 28 Dec 2026 05:00:00 +0000</pubDate>
+    <itunes:duration>0:05:04</itunes:duration>
+    <itunes:episode>5</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>06. Julius the Second</title>
+    <description>Julius the Second</description>
+    <itunes:summary>Julius the Second</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/06-julius-the-second.mp3" length="13729794" type="audio/mpeg"/>
+    <guid isPermaLink="false">f0c7c5f7-2be4-53ce-94ff-6e3a7a47f803</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <itunes:duration>0:28:12</itunes:duration>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>07. Leo the Tenth</title>
+    <description>Leo the Tenth</description>
+    <itunes:summary>Leo the Tenth</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/07-leo-the-tenth.mp3" length="18815870" type="audio/mpeg"/>
+    <guid isPermaLink="false">10a72cb3-2468-5ca4-bd99-8aa9c434ce2e</guid>
+    <pubDate>Mon, 28 Dec 2026 07:00:00 +0000</pubDate>
+    <itunes:duration>0:38:48</itunes:duration>
+    <itunes:episode>7</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>08. Adrian the Sixth</title>
+    <description>Adrian the Sixth</description>
+    <itunes:summary>Adrian the Sixth</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/08-adrian-the-sixth.mp3" length="9163457" type="audio/mpeg"/>
+    <guid isPermaLink="false">e4eebfb9-a483-5cb0-95d7-03a3c45bcb21</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+    <itunes:duration>0:18:42</itunes:duration>
+    <itunes:episode>8</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>09. Clement the Seventh</title>
+    <description>Clement the Seventh</description>
+    <itunes:summary>Clement the Seventh</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/09-clement-the-seventh.mp3" length="33723525" type="audio/mpeg"/>
+    <guid isPermaLink="false">050d24ae-d53e-53d5-9d6f-ae6a9bd1018a</guid>
+    <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
+    <itunes:duration>1:09:52</itunes:duration>
+    <itunes:episode>9</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>10. Paul the Third</title>
+    <description>Paul the Third</description>
+    <itunes:summary>Paul the Third</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/10-paul-the-third.mp3" length="34315072" type="audio/mpeg"/>
+    <guid isPermaLink="false">2569bf67-1cf4-5eed-9d37-5d8e7b0c5ce2</guid>
+    <pubDate>Mon, 28 Dec 2026 10:00:00 +0000</pubDate>
+    <itunes:duration>1:11:06</itunes:duration>
+    <itunes:episode>10</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>11. Julius the Third</title>
+    <description>Julius the Third</description>
+    <itunes:summary>Julius the Third</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/11-julius-the-third.mp3" length="29747202" type="audio/mpeg"/>
+    <guid isPermaLink="false">0a4457ca-21e6-538b-ada1-8b74bb24d563</guid>
+    <pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
+    <itunes:duration>1:01:35</itunes:duration>
+    <itunes:episode>11</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>12. Marcellus the Second</title>
+    <description>Marcellus the Second</description>
+    <itunes:summary>Marcellus the Second</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/12-marcellus-the-second.mp3" length="3237190" type="audio/mpeg"/>
+    <guid isPermaLink="false">a678425b-f2a9-54a5-a455-b11854d78744</guid>
+    <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>0:06:21</itunes:duration>
+    <itunes:episode>12</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>13. Paul the Fourth</title>
+    <description>Paul the Fourth</description>
+    <itunes:summary>Paul the Fourth</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/13-paul-the-fourth.mp3" length="16284737" type="audio/mpeg"/>
+    <guid isPermaLink="false">2e991b5b-5774-5b91-acbd-c369e65fc03a</guid>
+    <pubDate>Mon, 28 Dec 2026 13:00:00 +0000</pubDate>
+    <itunes:duration>0:33:32</itunes:duration>
+    <itunes:episode>13</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>14. Pius the Fourth</title>
+    <description>Pius the Fourth</description>
+    <itunes:summary>Pius the Fourth</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/14-pius-the-fourth.mp3" length="59801345" type="audio/mpeg"/>
+    <guid isPermaLink="false">4a2c84db-9f1f-5cac-ac70-cd65aa78f978</guid>
+    <pubDate>Mon, 28 Dec 2026 14:00:00 +0000</pubDate>
+    <itunes:duration>2:04:11</itunes:duration>
+    <itunes:episode>14</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>15. Pius the Fifth</title>
+    <description>Pius the Fifth</description>
+    <itunes:summary>Pius the Fifth</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/15-pius-the-fifth.mp3" length="10037440" type="audio/mpeg"/>
+    <guid isPermaLink="false">523b1533-18ca-5191-9459-fd807e9e84b8</guid>
+    <pubDate>Mon, 28 Dec 2026 15:00:00 +0000</pubDate>
+    <itunes:duration>0:20:31</itunes:duration>
+    <itunes:episode>15</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>16. Gregory the Thirteenth</title>
+    <description>Gregory the Thirteenth</description>
+    <itunes:summary>Gregory the Thirteenth</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/16-gregory-the-thirteenth.mp3" length="14315208" type="audio/mpeg"/>
+    <guid isPermaLink="false">9de37f48-29cf-5e83-bc91-7041df38eafe</guid>
+    <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
+    <itunes:duration>0:29:26</itunes:duration>
+    <itunes:episode>16</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>17. Sixtus the Fifth</title>
+    <description>Sixtus the Fifth</description>
+    <itunes:summary>Sixtus the Fifth</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/17-sixtus-the-fifth.mp3" length="53192130" type="audio/mpeg"/>
+    <guid isPermaLink="false">87b3a407-9802-5a25-aba8-e39e38925dd5</guid>
+    <pubDate>Mon, 28 Dec 2026 17:00:00 +0000</pubDate>
+    <itunes:duration>1:50:25</itunes:duration>
+    <itunes:episode>17</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>18. Urban the Seventh</title>
+    <description>Urban the Seventh</description>
+    <itunes:summary>Urban the Seventh</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/18-urban-the-seventh.mp3" length="3052867" type="audio/mpeg"/>
+    <guid isPermaLink="false">f5a87bbd-90ab-5d24-97f6-d12fb468ebbc</guid>
+    <pubDate>Mon, 28 Dec 2026 18:00:00 +0000</pubDate>
+    <itunes:duration>0:05:58</itunes:duration>
+    <itunes:episode>18</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>19. Gregory the Fourteenth</title>
+    <description>Gregory the Fourteenth</description>
+    <itunes:summary>Gregory the Fourteenth</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/19-gregory-the-fourteenth.mp3" length="4206792" type="audio/mpeg"/>
+    <guid isPermaLink="false">18506188-9aa1-5925-b0e4-28ab766e67b1</guid>
+    <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+    <itunes:duration>0:08:22</itunes:duration>
+    <itunes:episode>19</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>20. Innocent the Ninth</title>
+    <description>Innocent the Ninth</description>
+    <itunes:summary>Innocent the Ninth</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/20-innocent-the-ninth.mp3" length="2607044" type="audio/mpeg"/>
+    <guid isPermaLink="false">0311ffff-aaee-5e29-b272-d820cb99ec87</guid>
+    <pubDate>Mon, 28 Dec 2026 20:00:00 +0000</pubDate>
+    <itunes:duration>0:05:02</itunes:duration>
+    <itunes:episode>20</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>21. Clement the Eighth</title>
+    <description>Clement the Eighth</description>
+    <itunes:summary>Clement the Eighth</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/21-clement-the-eighth.mp3" length="21199748" type="audio/mpeg"/>
+    <guid isPermaLink="false">ee84d148-c5c8-57b3-b92f-4de8b4cf0ba6</guid>
+    <pubDate>Mon, 28 Dec 2026 21:00:00 +0000</pubDate>
+    <itunes:duration>0:43:46</itunes:duration>
+    <itunes:episode>21</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>22. Leo the Eleventh</title>
+    <description>Leo the Eleventh</description>
+    <itunes:summary>Leo the Eleventh</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/22-leo-the-eleventh.mp3" length="2709954" type="audio/mpeg"/>
+    <guid isPermaLink="false">0f2f2aab-fa78-591c-a5d5-5c9a7eccd4f3</guid>
+    <pubDate>Mon, 28 Dec 2026 22:00:00 +0000</pubDate>
+    <itunes:duration>0:05:15</itunes:duration>
+    <itunes:episode>22</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>23. Paul the Fifth</title>
+    <description>Paul the Fifth</description>
+    <itunes:summary>Paul the Fifth</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/23-paul-the-fifth.mp3" length="63140224" type="audio/mpeg"/>
+    <guid isPermaLink="false">e8bc1e69-bf6d-5af1-b82f-55fc35872ffe</guid>
+    <pubDate>Mon, 28 Dec 2026 23:00:00 +0000</pubDate>
+    <itunes:duration>2:11:09</itunes:duration>
+    <itunes:episode>23</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>24. Gregory the Fifteenth</title>
+    <description>Gregory the Fifteenth</description>
+    <itunes:summary>Gregory the Fifteenth</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/24-gregory-the-fifteenth.mp3" length="6788999" type="audio/mpeg"/>
+    <guid isPermaLink="false">207dee74-36d1-54a1-be65-21d7a7eb3183</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>0:13:45</itunes:duration>
+    <itunes:episode>24</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>25. Urban the Eighth</title>
+    <description>Urban the Eighth</description>
+    <itunes:summary>Urban the Eighth</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/25-urban-the-eighth.mp3" length="34389762" type="audio/mpeg"/>
+    <guid isPermaLink="false">2444b626-ecba-51f3-98dd-fcbac8e37aff</guid>
+    <pubDate>Tue, 29 Dec 2026 01:00:00 +0000</pubDate>
+    <itunes:duration>1:11:15</itunes:duration>
+    <itunes:episode>25</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>26. Innocent the Tenth</title>
+    <description>Innocent the Tenth</description>
+    <itunes:summary>Innocent the Tenth</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/26-innocent-the-tenth.mp3" length="41706308" type="audio/mpeg"/>
+    <guid isPermaLink="false">57f04b26-dc11-5edd-b58f-2e4c00cd5b9b</guid>
+    <pubDate>Tue, 29 Dec 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>1:26:29</itunes:duration>
+    <itunes:episode>26</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>27. Alexander the Seventh</title>
+    <description>Alexander the Seventh</description>
+    <itunes:summary>Alexander the Seventh</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/27-alexander-the-seventh.mp3" length="38372039" type="audio/mpeg"/>
+    <guid isPermaLink="false">b7018029-60b7-532a-8837-2c14550ba855</guid>
+    <pubDate>Tue, 29 Dec 2026 03:00:00 +0000</pubDate>
+    <itunes:duration>1:19:33</itunes:duration>
+    <itunes:episode>27</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>28. Clement the Ninth</title>
+    <description>Clement the Ninth</description>
+    <itunes:summary>Clement the Ninth</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/28-clement-the-ninth.mp3" length="20394883" type="audio/mpeg"/>
+    <guid isPermaLink="false">1e717c96-55a3-5af8-885c-26b555256932</guid>
+    <pubDate>Tue, 29 Dec 2026 04:00:00 +0000</pubDate>
+    <itunes:duration>0:42:06</itunes:duration>
+    <itunes:episode>28</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>29. Clement the Tenth</title>
+    <description>Clement the Tenth</description>
+    <itunes:summary>Clement the Tenth</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/29-clement-the-tenth.mp3" length="29840515" type="audio/mpeg"/>
+    <guid isPermaLink="false">c7aefe7a-fecd-50b7-a4e2-0ad3b80682d3</guid>
+    <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
+    <itunes:duration>1:01:46</itunes:duration>
+    <itunes:episode>29</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>30. Innocent the Eleventh</title>
+    <description>Innocent the Eleventh</description>
+    <itunes:summary>Innocent the Eleventh</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/rycaut/30-innocent-the-eleventh.mp3" length="28185287" type="audio/mpeg"/>
+    <guid isPermaLink="false">3a873ff0-200d-561f-b166-57aeea03826b</guid>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+    <itunes:duration>0:58:19</itunes:duration>
+    <itunes:episode>30</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>
