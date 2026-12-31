@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Fairbanks: History of Florida</title>
+  <link>https://recoveredpages.github.io/books/fairbanks.html</link>
+  <atom:link href="https://recoveredpages.github.io/audiobooks/fairbanks/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>George R. Fairbanks, History of Florida from Its Discovery by Ponce de Leon, in 1512, to the Close of the Florida War, in 1842 (Philadelphia: Lippincott, 1871): Dedication, Preface, and Chapters I–XXIII. Audiobook, one chapter per episode, read by Christopher (synthetic voice) for Recovered Pages. Footnotes, the Edition Note and the troop table omitted. Public domain text.</description>
+  <language>en-us</language>
+  <copyright>Public domain text (1871 edition)</copyright>
+  <lastBuildDate>Thu, 31 Dec 2026 14:35:10 +0000</lastBuildDate>
+  <itunes:author>Recovered Pages</itunes:author>
+  <itunes:summary>George R. Fairbanks, History of Florida from Its Discovery by Ponce de Leon, in 1512, to the Close of the Florida War, in 1842 (Philadelphia: Lippincott, 1871): Dedication, Preface, and Chapters I–XXIII. Audiobook, one chapter per episode, read by Christopher (synthetic voice) for Recovered Pages. Footnotes, the Edition Note and the troop table omitted. Public domain text.</itunes:summary>
+  <itunes:type>serial</itunes:type>
+  <itunes:image href="https://recoveredpages.github.io/audiobooks/fairbanks/cover-2400.jpg"/>
+  <image><url>https://recoveredpages.github.io/audiobooks/fairbanks/cover-2400.jpg</url><title>Fairbanks: History of Florida</title><link>https://recoveredpages.github.io/books/fairbanks.html</link></image>
+  <itunes:category text="History"/>
+  <itunes:explicit>false</itunes:explicit>
+  <item>
+    <title>00. Dedication</title>
+    <description>Dedication</description>
+    <itunes:summary>Dedication</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/00-dedication.mp3" length="436354" type="audio/mpeg"/>
+    <guid isPermaLink="false">2cc482fb-9600-5c94-86e7-bf6c07b4a82d</guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>0:00:20</itunes:duration>
+    <itunes:episode>0</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>01. Preface</title>
+    <description>Preface</description>
+    <itunes:summary>Preface</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/01-preface.mp3" length="1222783" type="audio/mpeg"/>
+    <guid isPermaLink="false">9164feaf-a765-5e89-98e4-637f4ca2b475</guid>
+    <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
+    <itunes:duration>0:01:59</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>02. Chapter I: Discovery of Florida by Ponce de Leon (1512–1525)</title>
+    <description>Chapter I: Discovery of Florida by Ponce de Leon (1512–1525)</description>
+    <itunes:summary>Chapter I: Discovery of Florida by Ponce de Leon (1512–1525)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/02-chapter-i-discovery-of-florida-by-ponce-de-leon-1512-1525.mp3" length="13159923" type="audio/mpeg"/>
+    <guid isPermaLink="false">8f7d6bb5-2f97-57ca-9769-b1cdc88558e2</guid>
+    <pubDate>Sun, 20 Dec 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>0:26:51</itunes:duration>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>03. Chapter II: Narvaez and Cabeça de Vaca (1527)</title>
+    <description>Chapter II: Narvaez and Cabeça de Vaca (1527)</description>
+    <itunes:summary>Chapter II: Narvaez and Cabeça de Vaca (1527)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/03-chapter-ii-narvaez-and-cabeca-de-vaca-1527.mp3" length="15046485" type="audio/mpeg"/>
+    <guid isPermaLink="false">09c4fb37-ee55-58c0-96d8-2ef90e4d1307</guid>
+    <pubDate>Sun, 20 Dec 2026 03:00:00 +0000</pubDate>
+    <itunes:duration>0:30:47</itunes:duration>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>04. Chapter III: Expedition of Hernando de Soto (1539)</title>
+    <description>Chapter III: Expedition of Hernando de Soto (1539)</description>
+    <itunes:summary>Chapter III: Expedition of Hernando de Soto (1539)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/04-chapter-iii-expedition-of-hernando-de-soto-1539.mp3" length="10211306" type="audio/mpeg"/>
+    <guid isPermaLink="false">9d19cdd5-d522-5a77-a500-adac8fa85be3</guid>
+    <pubDate>Sun, 20 Dec 2026 04:00:00 +0000</pubDate>
+    <itunes:duration>0:20:42</itunes:duration>
+    <itunes:episode>4</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>05. Chapter IV: Expedition of Hernando de Soto, Continued (1540)</title>
+    <description>Chapter IV: Expedition of Hernando de Soto, Continued (1540)</description>
+    <itunes:summary>Chapter IV: Expedition of Hernando de Soto, Continued (1540)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/05-chapter-iv-expedition-of-hernando-de-soto-continued-1540.mp3" length="10384308" type="audio/mpeg"/>
+    <guid isPermaLink="false">09a009ff-0306-5451-bf9c-0c9ee0db131c</guid>
+    <pubDate>Sun, 20 Dec 2026 05:00:00 +0000</pubDate>
+    <itunes:duration>0:21:04</itunes:duration>
+    <itunes:episode>5</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>06. Chapter V: Route of De Soto’s Expedition through Florida</title>
+    <description>Chapter V: Route of De Soto’s Expedition through Florida</description>
+    <itunes:summary>Chapter V: Route of De Soto’s Expedition through Florida</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/06-chapter-v-route-of-de-soto-s-expedition-through-florida.mp3" length="3476587" type="audio/mpeg"/>
+    <guid isPermaLink="false">ad067543-34cf-53dc-8ca1-9642f527eea1</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
+    <itunes:duration>0:06:40</itunes:duration>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>07. Chapter VI: Other Expeditions to Florida (1543–1561)</title>
+    <description>Chapter VI: Other Expeditions to Florida (1543–1561)</description>
+    <itunes:summary>Chapter VI: Other Expeditions to Florida (1543–1561)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/07-chapter-vi-other-expeditions-to-florida-1543-1561.mp3" length="12220643" type="audio/mpeg"/>
+    <guid isPermaLink="false">bd43a170-1e3b-5bff-80d6-46d5dded32b2</guid>
+    <pubDate>Sun, 20 Dec 2026 07:00:00 +0000</pubDate>
+    <itunes:duration>0:24:53</itunes:duration>
+    <itunes:episode>7</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>08. Chapter VII: Huguenot Settlements in Florida (1562–1564)</title>
+    <description>Chapter VII: Huguenot Settlements in Florida (1562–1564)</description>
+    <itunes:summary>Chapter VII: Huguenot Settlements in Florida (1562–1564)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/08-chapter-vii-huguenot-settlements-in-florida-1562-1564.mp3" length="16156651" type="audio/mpeg"/>
+    <guid isPermaLink="false">ff0a906d-f447-54ba-812d-cbfc0af2ece1</guid>
+    <pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+    <itunes:duration>0:33:05</itunes:duration>
+    <itunes:episode>8</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>09. Chapter VIII: Menendez and the Capture of Fort Caroline (1565)</title>
+    <description>Chapter VIII: Menendez and the Capture of Fort Caroline (1565)</description>
+    <itunes:summary>Chapter VIII: Menendez and the Capture of Fort Caroline (1565)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/09-chapter-viii-menendez-and-the-capture-of-fort-caroline-1565.mp3" length="8581623" type="audio/mpeg"/>
+    <guid isPermaLink="false">ec1e6ae1-49a9-552d-a5fd-587166f93f27</guid>
+    <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+    <itunes:duration>0:17:19</itunes:duration>
+    <itunes:episode>9</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>10. Chapter IX: Shipwreck and Massacre of Ribaut (1565)</title>
+    <description>Chapter IX: Shipwreck and Massacre of Ribaut (1565)</description>
+    <itunes:summary>Chapter IX: Shipwreck and Massacre of Ribaut (1565)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/10-chapter-ix-shipwreck-and-massacre-of-ribaut-1565.mp3" length="8849452" type="audio/mpeg"/>
+    <guid isPermaLink="false">2ba4c538-a751-5e31-ac29-6591af28da62</guid>
+    <pubDate>Sun, 20 Dec 2026 10:00:00 +0000</pubDate>
+    <itunes:duration>0:17:52</itunes:duration>
+    <itunes:episode>10</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>11. Chapter X: St. Augustine and the Explorations of Menendez (1566–1567)</title>
+    <description>Chapter X: St. Augustine and the Explorations of Menendez (1566–1567)</description>
+    <itunes:summary>Chapter X: St. Augustine and the Explorations of Menendez (1566–1567)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/11-chapter-x-st-augustine-and-the-explorations-of-menendez-1566-1567.mp3" length="7638406" type="audio/mpeg"/>
+    <guid isPermaLink="false">705ac1e5-437f-5016-8e44-f94d0ef784be</guid>
+    <pubDate>Sun, 20 Dec 2026 11:00:00 +0000</pubDate>
+    <itunes:duration>0:15:21</itunes:duration>
+    <itunes:episode>11</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>12. Chapter XI: Recapture of Fort Caroline by De Gourgues (1567)</title>
+    <description>Chapter XI: Recapture of Fort Caroline by De Gourgues (1567)</description>
+    <itunes:summary>Chapter XI: Recapture of Fort Caroline by De Gourgues (1567)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/12-chapter-xi-recapture-of-fort-caroline-by-de-gourgues-1567.mp3" length="11241781" type="audio/mpeg"/>
+    <guid isPermaLink="false">d2438c3b-2418-5e67-9c50-c6e97eb699b4</guid>
+    <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>0:22:51</itunes:duration>
+    <itunes:episode>12</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>13. Chapter XII: Drake’s Attack on St. Augustine and the Missions (1568–1696)</title>
+    <description>Chapter XII: Drake’s Attack on St. Augustine and the Missions (1568–1696)</description>
+    <itunes:summary>Chapter XII: Drake’s Attack on St. Augustine and the Missions (1568–1696)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/13-chapter-xii-drake-s-attack-on-st-augustine-and-the-missions-1568-1696.mp3" length="12520590" type="audio/mpeg"/>
+    <guid isPermaLink="false">dc461f73-94b7-531c-8973-51f8781d9724</guid>
+    <pubDate>Sun, 20 Dec 2026 13:00:00 +0000</pubDate>
+    <itunes:duration>0:25:31</itunes:duration>
+    <itunes:episode>13</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>14. Chapter XIII: Governor Moore’s Wars and Pensacola (1696–1722)</title>
+    <description>Chapter XIII: Governor Moore’s Wars and Pensacola (1696–1722)</description>
+    <itunes:summary>Chapter XIII: Governor Moore’s Wars and Pensacola (1696–1722)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/14-chapter-xiii-governor-moore-s-wars-and-pensacola-1696-1722.mp3" length="15197622" type="audio/mpeg"/>
+    <guid isPermaLink="false">b91357b8-4686-5489-8115-f8c467358e35</guid>
+    <pubDate>Sun, 20 Dec 2026 14:00:00 +0000</pubDate>
+    <itunes:duration>0:31:06</itunes:duration>
+    <itunes:episode>14</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>15. Chapter XIV: Oglethorpe and the Transfer to Britain (1722–1762)</title>
+    <description>Chapter XIV: Oglethorpe and the Transfer to Britain (1722–1762)</description>
+    <itunes:summary>Chapter XIV: Oglethorpe and the Transfer to Britain (1722–1762)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/15-chapter-xiv-oglethorpe-and-the-transfer-to-britain-1722-1762.mp3" length="16698298" type="audio/mpeg"/>
+    <guid isPermaLink="false">deae0691-1cd9-5b9f-9a20-4a171bdf42bf</guid>
+    <pubDate>Sun, 20 Dec 2026 15:00:00 +0000</pubDate>
+    <itunes:duration>0:34:13</itunes:duration>
+    <itunes:episode>15</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>16. Chapter XV: English Settlement of Florida (1763–1779)</title>
+    <description>Chapter XV: English Settlement of Florida (1763–1779)</description>
+    <itunes:summary>Chapter XV: English Settlement of Florida (1763–1779)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/16-chapter-xv-english-settlement-of-florida-1763-1779.mp3" length="14525798" type="audio/mpeg"/>
+    <guid isPermaLink="false">45a42e1a-a5e3-5f5e-ad62-92c979120d7f</guid>
+    <pubDate>Sun, 20 Dec 2026 16:00:00 +0000</pubDate>
+    <itunes:duration>0:29:42</itunes:duration>
+    <itunes:episode>16</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>17. Chapter XVI: De Galvez and Florida’s Return to Spain (1779–1784)</title>
+    <description>Chapter XVI: De Galvez and Florida’s Return to Spain (1779–1784)</description>
+    <itunes:summary>Chapter XVI: De Galvez and Florida’s Return to Spain (1779–1784)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/17-chapter-xvi-de-galvez-and-florida-s-return-to-spain-1779-1784.mp3" length="13530108" type="audio/mpeg"/>
+    <guid isPermaLink="false">230bbdb2-9eda-5a0c-a4b7-b1f1a467bfa4</guid>
+    <pubDate>Sun, 20 Dec 2026 17:00:00 +0000</pubDate>
+    <itunes:duration>0:27:37</itunes:duration>
+    <itunes:episode>17</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>18. Chapter XVII: Spanish Florida and the Patriot Rebellion (1784–1813)</title>
+    <description>Chapter XVII: Spanish Florida and the Patriot Rebellion (1784–1813)</description>
+    <itunes:summary>Chapter XVII: Spanish Florida and the Patriot Rebellion (1784–1813)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/18-chapter-xvii-spanish-florida-and-the-patriot-rebellion-1784-1813.mp3" length="13779330" type="audio/mpeg"/>
+    <guid isPermaLink="false">4e7f0148-a8b1-5220-be38-19d1f476498a</guid>
+    <pubDate>Sun, 20 Dec 2026 18:00:00 +0000</pubDate>
+    <itunes:duration>0:28:08</itunes:duration>
+    <itunes:episode>18</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>19. Chapter XVIII: Jackson and the Cession of Florida (1813–1821)</title>
+    <description>Chapter XVIII: Jackson and the Cession of Florida (1813–1821)</description>
+    <itunes:summary>Chapter XVIII: Jackson and the Cession of Florida (1813–1821)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/19-chapter-xviii-jackson-and-the-cession-of-florida-1813-1821.mp3" length="7996086" type="audio/mpeg"/>
+    <guid isPermaLink="false">6ec2a83f-13c7-5411-9ed4-30c85f904ff5</guid>
+    <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+    <itunes:duration>0:16:05</itunes:duration>
+    <itunes:episode>19</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>20. Chapter XIX: Organization of the Territory of Florida (1821–1833)</title>
+    <description>Chapter XIX: Organization of the Territory of Florida (1821–1833)</description>
+    <itunes:summary>Chapter XIX: Organization of the Territory of Florida (1821–1833)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/20-chapter-xix-organization-of-the-territory-of-florida-1821-1833.mp3" length="12864446" type="audio/mpeg"/>
+    <guid isPermaLink="false">ed979be7-1efb-59b8-af3c-1c5014cd9e31</guid>
+    <pubDate>Sun, 20 Dec 2026 20:00:00 +0000</pubDate>
+    <itunes:duration>0:26:14</itunes:duration>
+    <itunes:episode>20</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>21. Chapter XX: Outbreak of the Florida War (1834–1836)</title>
+    <description>Chapter XX: Outbreak of the Florida War (1834–1836)</description>
+    <itunes:summary>Chapter XX: Outbreak of the Florida War (1834–1836)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/21-chapter-xx-outbreak-of-the-florida-war-1834-1836.mp3" length="16301986" type="audio/mpeg"/>
+    <guid isPermaLink="false">09d8f906-471c-5f05-95cf-ab33e17789c6</guid>
+    <pubDate>Sun, 20 Dec 2026 21:00:00 +0000</pubDate>
+    <itunes:duration>0:33:24</itunes:duration>
+    <itunes:episode>21</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>22. Chapter XXI: The Florida War under General Jesup (1836–1837)</title>
+    <description>Chapter XXI: The Florida War under General Jesup (1836–1837)</description>
+    <itunes:summary>Chapter XXI: The Florida War under General Jesup (1836–1837)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/22-chapter-xxi-the-florida-war-under-general-jesup-1836-1837.mp3" length="13228084" type="audio/mpeg"/>
+    <guid isPermaLink="false">f50099f4-700d-52d0-9198-120bd555fcd0</guid>
+    <pubDate>Sun, 20 Dec 2026 22:00:00 +0000</pubDate>
+    <itunes:duration>0:26:59</itunes:duration>
+    <itunes:episode>22</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>23. Chapter XXII: The Florida War under General Taylor (1838–1842)</title>
+    <description>Chapter XXII: The Florida War under General Taylor (1838–1842)</description>
+    <itunes:summary>Chapter XXII: The Florida War under General Taylor (1838–1842)</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/23-chapter-xxii-the-florida-war-under-general-taylor-1838-1842.mp3" length="14257592" type="audio/mpeg"/>
+    <guid isPermaLink="false">b17213fe-5275-5217-8756-395f73ab7183</guid>
+    <pubDate>Sun, 20 Dec 2026 23:00:00 +0000</pubDate>
+    <itunes:duration>0:29:08</itunes:duration>
+    <itunes:episode>23</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>24. Chapter XXIII: The Florida War under General Worth, and Its Close</title>
+    <description>Chapter XXIII: The Florida War under General Worth, and Its Close</description>
+    <itunes:summary>Chapter XXIII: The Florida War under General Worth, and Its Close</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/fairbanks/24-chapter-xxiii-the-florida-war-under-general-worth-and-its-close.mp3" length="13777914" type="audio/mpeg"/>
+    <guid isPermaLink="false">f9ca3fb4-6b8a-5493-bb13-80aa8699e303</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>0:28:08</itunes:duration>
+    <itunes:episode>24</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>
