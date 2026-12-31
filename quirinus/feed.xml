@@ -1,0 +1,991 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Quirinus: Letters from Rome on the Council (1870)</title>
+  <link>https://recoveredpages.github.io/books/quirinus.html</link>
+  <atom:link href="https://recoveredpages.github.io/audiobooks/quirinus/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Quirinus (Johann Joseph Ignaz von Döllinger, with Lord Acton, Johann Friedrich, and others), Letters from Rome on the Council (London, Oxford, and Cambridge: Rivingtons, 1870), authorized translation by Henry Nutcombe Oxenham, reprinted from the Allgemeine Zeitung. Written during the First Vatican Council, these letters report the preparations for the Council, its debates and procedures, and the struggle over the definition of papal infallibility, from the standpoint of Catholics opposed to the definition. Complete audiobook (preface, six preliminary essays, sixty-nine letters, and five appendices), one division per episode, read by Andrew (synthetic voice) for Recovered Pages; footnotes omitted. Public domain text.</description>
+  <language>en-us</language>
+  <copyright>Public domain text (1870)</copyright>
+  <lastBuildDate>Thu, 31 Dec 2026 14:35:10 +0000</lastBuildDate>
+  <itunes:author>Recovered Pages</itunes:author>
+  <itunes:summary>Quirinus (Johann Joseph Ignaz von Döllinger, with Lord Acton, Johann Friedrich, and others), Letters from Rome on the Council (London, Oxford, and Cambridge: Rivingtons, 1870), authorized translation by Henry Nutcombe Oxenham, reprinted from the Allgemeine Zeitung. Written during the First Vatican Council, these letters report the preparations for the Council, its debates and procedures, and the struggle over the definition of papal infallibility, from the standpoint of Catholics opposed to the definition. Complete audiobook (preface, six preliminary essays, sixty-nine letters, and five appendices), one division per episode, read by Andrew (synthetic voice) for Recovered Pages; footnotes omitted. Public domain text.</itunes:summary>
+  <itunes:type>serial</itunes:type>
+  <itunes:image href="https://recoveredpages.github.io/audiobooks/quirinus/cover-2400.jpg"/>
+  <image><url>https://recoveredpages.github.io/audiobooks/quirinus/cover-2400.jpg</url><title>Quirinus: Letters from Rome on the Council (1870)</title><link>https://recoveredpages.github.io/books/quirinus.html</link></image>
+  <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Christianity"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <item>
+    <title>01. Preface</title>
+    <description>Preface</description>
+    <itunes:summary>Preface</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/01-Preface.mp3" length="1293825" type="audio/mpeg"/>
+    <guid isPermaLink="false">2b578f88-3a06-50a1-9bb1-3c70c2ab5ba7</guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>0:00:49</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>02. Views of the Council</title>
+    <description>Views of the Council</description>
+    <itunes:summary>Views of the Council</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/02-Preliminary-Essay-I-Views-of-the-Council.mp3" length="2607435" type="audio/mpeg"/>
+    <guid isPermaLink="false">d27645ed-543a-54d8-a6cc-f5fb1a69281a</guid>
+    <pubDate>Sun, 27 Dec 2026 01:00:00 +0000</pubDate>
+    <itunes:duration>0:04:28</itunes:duration>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>03. The Future Council</title>
+    <description>The Future Council</description>
+    <itunes:summary>The Future Council</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/03-Preliminary-Essay-II-The-Future-Council.mp3" length="3615574" type="audio/mpeg"/>
+    <guid isPermaLink="false">f8e45c88-78c0-5e25-8500-afc99b4ed4b2</guid>
+    <pubDate>Sun, 27 Dec 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>0:07:16</itunes:duration>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>04. Prince Hohenlohe and the Council</title>
+    <description>Prince Hohenlohe and the Council</description>
+    <itunes:summary>Prince Hohenlohe and the Council</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/04-Preliminary-Essay-III-Prince-Hohenlohe-and-the-Council.mp3" length="7249472" type="audio/mpeg"/>
+    <guid isPermaLink="false">d2eeab16-3cf1-5a5b-8db6-dbabae68fb65</guid>
+    <pubDate>Sun, 27 Dec 2026 03:00:00 +0000</pubDate>
+    <itunes:duration>0:17:21</itunes:duration>
+    <itunes:episode>4</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>05. The Council</title>
+    <description>The Council</description>
+    <itunes:summary>The Council</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/05-Preliminary-Essay-IV-The-Council.mp3" length="5454405" type="audio/mpeg"/>
+    <guid isPermaLink="false">f7713ae5-8db1-5c2c-b404-46e207bff241</guid>
+    <pubDate>Sun, 27 Dec 2026 04:00:00 +0000</pubDate>
+    <itunes:duration>0:12:22</itunes:duration>
+    <itunes:episode>5</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>06. The Fulda Pastoral</title>
+    <description>The Fulda Pastoral</description>
+    <itunes:summary>The Fulda Pastoral</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/06-Preliminary-Essay-V-The-Fulda-Pastoral.mp3" length="2917485" type="audio/mpeg"/>
+    <guid isPermaLink="false">f15daee2-5c89-567c-acd0-67e89b7b9224</guid>
+    <pubDate>Sun, 27 Dec 2026 05:00:00 +0000</pubDate>
+    <itunes:duration>0:05:19</itunes:duration>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>07. The Bishops and the Council</title>
+    <description>The Bishops and the Council</description>
+    <itunes:summary>The Bishops and the Council</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/07-Preliminary-Essay-VI-The-Bishops-and-the-Council.mp3" length="8574002" type="audio/mpeg"/>
+    <guid isPermaLink="false">b25b2bcf-888f-5dfb-91e3-d720e2732b8c</guid>
+    <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+    <itunes:duration>0:21:01</itunes:duration>
+    <itunes:episode>7</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>08. First Letter — Freedom of the Council and the Aims of the Jesuits</title>
+    <description>First Letter — Freedom of the Council and the Aims of the Jesuits</description>
+    <itunes:summary>First Letter — Freedom of the Council and the Aims of the Jesuits</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/08-First-Letter-Freedom-of-the-Council-and-the-Aims-of-the-Jesuits.mp3" length="11084634" type="audio/mpeg"/>
+    <guid isPermaLink="false">639f5c71-2813-5709-b18a-dfb44a9c8feb</guid>
+    <pubDate>Sun, 27 Dec 2026 07:00:00 +0000</pubDate>
+    <itunes:duration>0:27:59</itunes:duration>
+    <itunes:episode>8</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>09. Second Letter — Composition of the Council and Strength of the Parties</title>
+    <description>Second Letter — Composition of the Council and Strength of the Parties</description>
+    <itunes:summary>Second Letter — Composition of the Council and Strength of the Parties</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/09-Second-Letter-Composition-of-the-Council-and-Strength-of-the-Parties.mp3" length="4012074" type="audio/mpeg"/>
+    <guid isPermaLink="false">e7518989-49f3-5cac-8c77-918768468368</guid>
+    <pubDate>Sun, 27 Dec 2026 08:00:00 +0000</pubDate>
+    <itunes:duration>0:08:22</itunes:duration>
+    <itunes:episode>9</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>10. Third Letter — Expectations from the New Dogma and the Election of the Commission</title>
+    <description>Third Letter — Expectations from the New Dogma and the Election of the Commission</description>
+    <itunes:summary>Third Letter — Expectations from the New Dogma and the Election of the Commission</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/10-Third-Letter-Expectations-from-the-New-Dogma-and-the-Election-of-the-Commission.mp3" length="3869684" type="audio/mpeg"/>
+    <guid isPermaLink="false">036a4c8c-b76c-5d50-a45c-d9d8dd0845ea</guid>
+    <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
+    <itunes:duration>0:07:58</itunes:duration>
+    <itunes:episode>10</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>11. Fourth Letter — Theology at Rome and the Question of the Council’s Freedom</title>
+    <description>Fourth Letter — Theology at Rome and the Question of the Council’s Freedom</description>
+    <itunes:summary>Fourth Letter — Theology at Rome and the Question of the Council’s Freedom</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/11-Fourth-Letter-Theology-at-Rome-and-the-Question-of-the-Council-s-Freedom.mp3" length="4772732" type="audio/mpeg"/>
+    <guid isPermaLink="false">2912658e-f33d-525d-ae2b-51d549317de6</guid>
+    <pubDate>Sun, 27 Dec 2026 10:00:00 +0000</pubDate>
+    <itunes:duration>0:10:28</itunes:duration>
+    <itunes:episode>11</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>12. Fifth Letter — The Protest against the Regolamento and the Oriental Bishops</title>
+    <description>Fifth Letter — The Protest against the Regolamento and the Oriental Bishops</description>
+    <itunes:summary>Fifth Letter — The Protest against the Regolamento and the Oriental Bishops</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/12-Fifth-Letter-The-Protest-against-the-Regolamento-and-the-Oriental-Bishops.mp3" length="3775690" type="audio/mpeg"/>
+    <guid isPermaLink="false">ed04ba6f-e66b-5fb1-a815-7120e88aeed1</guid>
+    <pubDate>Sun, 27 Dec 2026 11:00:00 +0000</pubDate>
+    <itunes:duration>0:07:42</itunes:duration>
+    <itunes:episode>12</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>13. Sixth Letter — The Schema de Fide and the Death of Cardinal Reisach</title>
+    <description>Sixth Letter — The Schema de Fide and the Death of Cardinal Reisach</description>
+    <itunes:summary>Sixth Letter — The Schema de Fide and the Death of Cardinal Reisach</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/13-Sixth-Letter-The-Schema-de-Fide-and-the-Death-of-Cardinal-Reisach.mp3" length="3741368" type="audio/mpeg"/>
+    <guid isPermaLink="false">5d88f83a-ed81-5233-8c0f-a3f457d3bf05</guid>
+    <pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>0:07:36</itunes:duration>
+    <itunes:episode>13</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>14. Seventh Letter — Haynald’s Proposal and the Debate on the Schema de Fide</title>
+    <description>Seventh Letter — Haynald’s Proposal and the Debate on the Schema de Fide</description>
+    <itunes:summary>Seventh Letter — Haynald’s Proposal and the Debate on the Schema de Fide</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/14-Seventh-Letter-Haynald-s-Proposal-and-the-Debate-on-the-Schema-de-Fide.mp3" length="5285736" type="audio/mpeg"/>
+    <guid isPermaLink="false">b45537e6-58ce-5f0c-ab7f-35dc0420a668</guid>
+    <pubDate>Sun, 27 Dec 2026 13:00:00 +0000</pubDate>
+    <itunes:duration>0:11:54</itunes:duration>
+    <itunes:episode>14</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>15. Eighth Letter — The Epiphany Session and the Infallibilist Address</title>
+    <description>Eighth Letter — The Epiphany Session and the Infallibilist Address</description>
+    <itunes:summary>Eighth Letter — The Epiphany Session and the Infallibilist Address</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/15-Eighth-Letter-The-Epiphany-Session-and-the-Infallibilist-Address.mp3" length="3669582" type="audio/mpeg"/>
+    <guid isPermaLink="false">cfb8f374-c62e-5303-a6d7-9045aca25d3c</guid>
+    <pubDate>Sun, 27 Dec 2026 14:00:00 +0000</pubDate>
+    <itunes:duration>0:07:25</itunes:duration>
+    <itunes:episode>15</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>16. Ninth Letter — Protests against the Regolamento and the First Month Reviewed</title>
+    <description>Ninth Letter — Protests against the Regolamento and the First Month Reviewed</description>
+    <itunes:summary>Ninth Letter — Protests against the Regolamento and the First Month Reviewed</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/16-Ninth-Letter-Protests-against-the-Regolamento-and-the-First-Month-Reviewed.mp3" length="6954932" type="audio/mpeg"/>
+    <guid isPermaLink="false">91136118-5659-5f40-b591-70a7d1337392</guid>
+    <pubDate>Sun, 27 Dec 2026 15:00:00 +0000</pubDate>
+    <itunes:duration>0:16:32</itunes:duration>
+    <itunes:episode>16</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>17. Tenth Letter — The Pope’s Speech on the Opposition and the Addresses</title>
+    <description>Tenth Letter — The Pope’s Speech on the Opposition and the Addresses</description>
+    <itunes:summary>Tenth Letter — The Pope’s Speech on the Opposition and the Addresses</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/17-Tenth-Letter-The-Pope-s-Speech-on-the-Opposition-and-the-Addresses.mp3" length="4391027" type="audio/mpeg"/>
+    <guid isPermaLink="false">90a44647-039f-5626-817b-5bc99ec2fa00</guid>
+    <pubDate>Sun, 27 Dec 2026 16:00:00 +0000</pubDate>
+    <itunes:duration>0:09:25</itunes:duration>
+    <itunes:episode>17</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>18. Eleventh Letter — The Pope’s Love of New Dogmas and the Schema de Disciplina</title>
+    <description>Eleventh Letter — The Pope’s Love of New Dogmas and the Schema de Disciplina</description>
+    <itunes:summary>Eleventh Letter — The Pope’s Love of New Dogmas and the Schema de Disciplina</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/18-Eleventh-Letter-The-Pope-s-Love-of-New-Dogmas-and-the-Schema-de-Disciplina.mp3" length="4680340" type="audio/mpeg"/>
+    <guid isPermaLink="false">b09a0351-3104-5c58-abe9-baccdc80d110</guid>
+    <pubDate>Sun, 27 Dec 2026 17:00:00 +0000</pubDate>
+    <itunes:duration>0:10:13</itunes:duration>
+    <itunes:episode>18</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>19. Twelfth Letter — Strossmayer’s Speech on the Reform of Church Government</title>
+    <description>Twelfth Letter — Strossmayer’s Speech on the Reform of Church Government</description>
+    <itunes:summary>Twelfth Letter — Strossmayer’s Speech on the Reform of Church Government</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/19-Twelfth-Letter-Strossmayer-s-Speech-on-the-Reform-of-Church-Government.mp3" length="3520405" type="audio/mpeg"/>
+    <guid isPermaLink="false">868efd61-3506-53f5-9dec-bc3d5c4e28fe</guid>
+    <pubDate>Sun, 27 Dec 2026 18:00:00 +0000</pubDate>
+    <itunes:duration>0:07:00</itunes:duration>
+    <itunes:episode>19</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>20. Thirteenth Letter — The Opposition Addresses Returned and the Chaldean Patriarch</title>
+    <description>Thirteenth Letter — The Opposition Addresses Returned and the Chaldean Patriarch</description>
+    <itunes:summary>Thirteenth Letter — The Opposition Addresses Returned and the Chaldean Patriarch</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/20-Thirteenth-Letter-The-Opposition-Addresses-Returned-and-the-Chaldean-Patriarch.mp3" length="4844095" type="audio/mpeg"/>
+    <guid isPermaLink="false">a2cda8fb-4101-5e35-bf55-e942b8833c93</guid>
+    <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+    <itunes:duration>0:10:40</itunes:duration>
+    <itunes:episode>20</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>21. Fourteenth Letter — The Three Parties in the Council and the Addresses against the Dogma</title>
+    <description>Fourteenth Letter — The Three Parties in the Council and the Addresses against the Dogma</description>
+    <itunes:summary>Fourteenth Letter — The Three Parties in the Council and the Addresses against the Dogma</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/21-Fourteenth-Letter-The-Three-Parties-in-the-Council-and-the-Addresses-against-the-Dogma.mp3" length="4907823" type="audio/mpeg"/>
+    <guid isPermaLink="false">553fa4c2-821a-5679-80e9-be246a34a16c</guid>
+    <pubDate>Sun, 27 Dec 2026 20:00:00 +0000</pubDate>
+    <itunes:duration>0:10:51</itunes:duration>
+    <itunes:episode>21</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>22. Fifteenth Letter — The Schemata de Disciplina and de Ecclesia</title>
+    <description>Fifteenth Letter — The Schemata de Disciplina and de Ecclesia</description>
+    <itunes:summary>Fifteenth Letter — The Schemata de Disciplina and de Ecclesia</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/22-Fifteenth-Letter-The-Schemata-de-Disciplina-and-de-Ecclesia.mp3" length="7336451" type="audio/mpeg"/>
+    <guid isPermaLink="false">f08987ec-99ef-52b7-8b19-0c604abfac5d</guid>
+    <pubDate>Sun, 27 Dec 2026 21:00:00 +0000</pubDate>
+    <itunes:duration>0:17:35</itunes:duration>
+    <itunes:episode>22</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>23. Sixteenth Letter — The Firmness of the Opposition and Ketteler’s Vacillation</title>
+    <description>Sixteenth Letter — The Firmness of the Opposition and Ketteler’s Vacillation</description>
+    <itunes:summary>Sixteenth Letter — The Firmness of the Opposition and Ketteler’s Vacillation</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/23-Sixteenth-Letter-The-Firmness-of-the-Opposition-and-Ketteler-s-Vacillation.mp3" length="5276231" type="audio/mpeg"/>
+    <guid isPermaLink="false">4d397823-fdb2-5b96-bbf2-fd081c90b11c</guid>
+    <pubDate>Sun, 27 Dec 2026 22:00:00 +0000</pubDate>
+    <itunes:duration>0:11:52</itunes:duration>
+    <itunes:episode>23</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>24. Seventeenth Letter — The Anti-Infallibilist Address and Rauscher’s Treatise</title>
+    <description>Seventeenth Letter — The Anti-Infallibilist Address and Rauscher’s Treatise</description>
+    <itunes:summary>Seventeenth Letter — The Anti-Infallibilist Address and Rauscher’s Treatise</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/24-Seventeenth-Letter-The-Anti-Infallibilist-Address-and-Rauscher-s-Treatise.mp3" length="3587870" type="audio/mpeg"/>
+    <guid isPermaLink="false">31cfc551-a424-54cd-8fd2-c0f3931bd07f</guid>
+    <pubDate>Sun, 27 Dec 2026 23:00:00 +0000</pubDate>
+    <itunes:duration>0:07:11</itunes:duration>
+    <itunes:episode>24</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>25. Eighteenth Letter — Rumours of a Dissolution and the Fanaticism of Pius IX</title>
+    <description>Eighteenth Letter — Rumours of a Dissolution and the Fanaticism of Pius IX</description>
+    <itunes:summary>Eighteenth Letter — Rumours of a Dissolution and the Fanaticism of Pius IX</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/25-Eighteenth-Letter-Rumours-of-a-Dissolution-and-the-Fanaticism-of-Pius-IX.mp3" length="8507935" type="audio/mpeg"/>
+    <guid isPermaLink="false">4cf28aa7-bd31-50ad-bdb0-b9e32f120706</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>0:20:50</itunes:duration>
+    <itunes:episode>25</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>26. Nineteenth Letter — The New Regolamento and Gratry’s Letter on Forgeries</title>
+    <description>Nineteenth Letter — The New Regolamento and Gratry’s Letter on Forgeries</description>
+    <itunes:summary>Nineteenth Letter — The New Regolamento and Gratry’s Letter on Forgeries</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/26-Nineteenth-Letter-The-New-Regolamento-and-Gratry-s-Letter-on-Forgeries.mp3" length="6854600" type="audio/mpeg"/>
+    <guid isPermaLink="false">b9a6af23-758d-5908-b147-a72f832b1343</guid>
+    <pubDate>Mon, 28 Dec 2026 01:00:00 +0000</pubDate>
+    <itunes:duration>0:16:15</itunes:duration>
+    <itunes:episode>26</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>27. Twentieth Letter — The Debate on the Little Catechism</title>
+    <description>Twentieth Letter — The Debate on the Little Catechism</description>
+    <itunes:summary>Twentieth Letter — The Debate on the Little Catechism</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/27-Twentieth-Letter-The-Debate-on-the-Little-Catechism.mp3" length="4032222" type="audio/mpeg"/>
+    <guid isPermaLink="false">60b622dd-504f-5a2c-be0b-3e191fc2e0ed</guid>
+    <pubDate>Mon, 28 Dec 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>0:08:25</itunes:duration>
+    <itunes:episode>27</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>28. Twenty-First Letter — Gratry, Döllinger, and the German Bishops</title>
+    <description>Twenty-First Letter — Gratry, Döllinger, and the German Bishops</description>
+    <itunes:summary>Twenty-First Letter — Gratry, Döllinger, and the German Bishops</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/28-Twenty-First-Letter-Gratry-D-llinger-and-the-German-Bishops.mp3" length="4026765" type="audio/mpeg"/>
+    <guid isPermaLink="false">ce436e15-6442-5c42-a484-5277a4215c87</guid>
+    <pubDate>Mon, 28 Dec 2026 03:00:00 +0000</pubDate>
+    <itunes:duration>0:08:24</itunes:duration>
+    <itunes:episode>28</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>29. Twenty-Second Letter — The Schema on the Church and the Primacy</title>
+    <description>Twenty-Second Letter — The Schema on the Church and the Primacy</description>
+    <itunes:summary>Twenty-Second Letter — The Schema on the Church and the Primacy</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/29-Twenty-Second-Letter-The-Schema-on-the-Church-and-the-Primacy.mp3" length="5537394" type="audio/mpeg"/>
+    <guid isPermaLink="false">74b8a565-7163-5b34-be66-55e7d84d05e3</guid>
+    <pubDate>Mon, 28 Dec 2026 04:00:00 +0000</pubDate>
+    <itunes:duration>0:12:36</itunes:duration>
+    <itunes:episode>29</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>30. Twenty-Third Letter — The New Regolamento and the Schema on the Papacy</title>
+    <description>Twenty-Third Letter — The New Regolamento and the Schema on the Papacy</description>
+    <itunes:summary>Twenty-Third Letter — The New Regolamento and the Schema on the Papacy</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/30-Twenty-Third-Letter-The-New-Regolamento-and-the-Schema-on-the-Papacy.mp3" length="6778920" type="audio/mpeg"/>
+    <guid isPermaLink="false">595fbea6-a9ad-52b7-9960-be4deedab243</guid>
+    <pubDate>Mon, 28 Dec 2026 05:00:00 +0000</pubDate>
+    <itunes:duration>0:16:02</itunes:duration>
+    <itunes:episode>30</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>31. Twenty-Fourth Letter — The Parties among the French, English, Irish, and Italian Bishops</title>
+    <description>Twenty-Fourth Letter — The Parties among the French, English, Irish, and Italian Bishops</description>
+    <itunes:summary>Twenty-Fourth Letter — The Parties among the French, English, Irish, and Italian Bishops</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/31-Twenty-Fourth-Letter-The-Parties-among-the-French-English-Irish-and-Italian-Bishops.mp3" length="4631787" type="audio/mpeg"/>
+    <guid isPermaLink="false">20ea1a6c-62d8-5b8d-9fe0-bfc0f78cc413</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+    <itunes:duration>0:10:05</itunes:duration>
+    <itunes:episode>31</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>32. Twenty-Fifth Letter — The Council and the Three Powers It Serves</title>
+    <description>Twenty-Fifth Letter — The Council and the Three Powers It Serves</description>
+    <itunes:summary>Twenty-Fifth Letter — The Council and the Three Powers It Serves</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/32-Twenty-Fifth-Letter-The-Council-and-the-Three-Powers-It-Serves.mp3" length="5739918" type="audio/mpeg"/>
+    <guid isPermaLink="false">6ec28aed-8584-53a4-9340-6f2500170abb</guid>
+    <pubDate>Mon, 28 Dec 2026 07:00:00 +0000</pubDate>
+    <itunes:duration>0:13:09</itunes:duration>
+    <itunes:episode>32</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>33. Twenty-Sixth Letter — Haynald on the Breviary and Ketteler’s Attack on These Letters</title>
+    <description>Twenty-Sixth Letter — Haynald on the Breviary and Ketteler’s Attack on These Letters</description>
+    <itunes:summary>Twenty-Sixth Letter — Haynald on the Breviary and Ketteler’s Attack on These Letters</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/33-Twenty-Sixth-Letter-Haynald-on-the-Breviary-and-Ketteler-s-Attack-on-These-Letters.mp3" length="4680644" type="audio/mpeg"/>
+    <guid isPermaLink="false">456c128e-1231-5bb0-84b4-7bf5203cd1f3</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+    <itunes:duration>0:10:13</itunes:duration>
+    <itunes:episode>33</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>34. Twenty-Seventh Letter — The Expected Triumph of the Infallibilists and the Protests</title>
+    <description>Twenty-Seventh Letter — The Expected Triumph of the Infallibilists and the Protests</description>
+    <itunes:summary>Twenty-Seventh Letter — The Expected Triumph of the Infallibilists and the Protests</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/34-Twenty-Seventh-Letter-The-Expected-Triumph-of-the-Infallibilists-and-the-Protests.mp3" length="6970514" type="audio/mpeg"/>
+    <guid isPermaLink="false">add94cd4-077c-5592-8159-ae94941a361f</guid>
+    <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
+    <itunes:duration>0:16:34</itunes:duration>
+    <itunes:episode>34</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>35. Twenty-Eighth Letter — The Infallibilist Decree and Daru’s Letter</title>
+    <description>Twenty-Eighth Letter — The Infallibilist Decree and Daru’s Letter</description>
+    <itunes:summary>Twenty-Eighth Letter — The Infallibilist Decree and Daru’s Letter</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/35-Twenty-Eighth-Letter-The-Infallibilist-Decree-and-Daru-s-Letter.mp3" length="4465543" type="audio/mpeg"/>
+    <guid isPermaLink="false">09eeaf49-2b11-5bb6-a5a9-bff3dd871788</guid>
+    <pubDate>Mon, 28 Dec 2026 10:00:00 +0000</pubDate>
+    <itunes:duration>0:09:37</itunes:duration>
+    <itunes:episode>35</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>36. Twenty-Ninth Letter — The Rival Parties and the Plan of Acclamation</title>
+    <description>Twenty-Ninth Letter — The Rival Parties and the Plan of Acclamation</description>
+    <itunes:summary>Twenty-Ninth Letter — The Rival Parties and the Plan of Acclamation</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/36-Twenty-Ninth-Letter-The-Rival-Parties-and-the-Plan-of-Acclamation.mp3" length="7518805" type="audio/mpeg"/>
+    <guid isPermaLink="false">a7cbcd25-df1d-559f-8148-f4726fdc9e15</guid>
+    <pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
+    <itunes:duration>0:18:05</itunes:duration>
+    <itunes:episode>36</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>37. Thirtieth Letter — Newman’s Letter to Ullathorne and the Attack on Montalembert</title>
+    <description>Thirtieth Letter — Newman’s Letter to Ullathorne and the Attack on Montalembert</description>
+    <itunes:summary>Thirtieth Letter — Newman’s Letter to Ullathorne and the Attack on Montalembert</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/37-Thirtieth-Letter-Newman-s-Letter-to-Ullathorne-and-the-Attack-on-Montalembert.mp3" length="5163805" type="audio/mpeg"/>
+    <guid isPermaLink="false">d5bc140b-4129-52d2-8c43-e635b11d8c48</guid>
+    <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>0:11:33</itunes:duration>
+    <itunes:episode>37</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>38. Thirty-First Letter — The Complaints of the Bishops and the Forbidden Conferences</title>
+    <description>Thirty-First Letter — The Complaints of the Bishops and the Forbidden Conferences</description>
+    <itunes:summary>Thirty-First Letter — The Complaints of the Bishops and the Forbidden Conferences</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/38-Thirty-First-Letter-The-Complaints-of-the-Bishops-and-the-Forbidden-Conferences.mp3" length="7582977" type="audio/mpeg"/>
+    <guid isPermaLink="false">acdb0b5f-d663-50b3-b44a-5d58e0c9a065</guid>
+    <pubDate>Mon, 28 Dec 2026 13:00:00 +0000</pubDate>
+    <itunes:duration>0:18:16</itunes:duration>
+    <itunes:episode>38</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>39. Thirty-Second Letter — The Debate of March 22 and Strossmayer’s Interrupted Speech</title>
+    <description>Thirty-Second Letter — The Debate of March 22 and Strossmayer’s Interrupted Speech</description>
+    <itunes:summary>Thirty-Second Letter — The Debate of March 22 and Strossmayer’s Interrupted Speech</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/39-Thirty-Second-Letter-The-Debate-of-March-22-and-Strossmayer-s-Interrupted-Speech.mp3" length="7120133" type="audio/mpeg"/>
+    <guid isPermaLink="false">9d3cdc89-9cf2-58f0-96ce-298fc6a23c52</guid>
+    <pubDate>Mon, 28 Dec 2026 14:00:00 +0000</pubDate>
+    <itunes:duration>0:16:59</itunes:duration>
+    <itunes:episode>39</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>40. Thirty-Third Letter — The Vote on the Preamble and the Rumoured Abdication of Pius IX</title>
+    <description>Thirty-Third Letter — The Vote on the Preamble and the Rumoured Abdication of Pius IX</description>
+    <itunes:summary>Thirty-Third Letter — The Vote on the Preamble and the Rumoured Abdication of Pius IX</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/40-Thirty-Third-Letter-The-Vote-on-the-Preamble-and-the-Rumoured-Abdication-of-Pius-IX.mp3" length="5786807" type="audio/mpeg"/>
+    <guid isPermaLink="false">779fccfe-6fa6-5b9e-af87-6dcbe862bc59</guid>
+    <pubDate>Mon, 28 Dec 2026 15:00:00 +0000</pubDate>
+    <itunes:duration>0:13:17</itunes:duration>
+    <itunes:episode>40</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>41. Thirty-Fourth Letter — Antonelli’s Reply to the French Note</title>
+    <description>Thirty-Fourth Letter — Antonelli’s Reply to the French Note</description>
+    <itunes:summary>Thirty-Fourth Letter — Antonelli’s Reply to the French Note</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/41-Thirty-Fourth-Letter-Antonelli-s-Reply-to-the-French-Note.mp3" length="4791585" type="audio/mpeg"/>
+    <guid isPermaLink="false">f69b32d6-a325-5fc3-8ec7-6435a1981250</guid>
+    <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
+    <itunes:duration>0:10:31</itunes:duration>
+    <itunes:episode>41</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>42. Thirty-Fifth Letter — The Devotions of Rome and the Campaign for Infallibility</title>
+    <description>Thirty-Fifth Letter — The Devotions of Rome and the Campaign for Infallibility</description>
+    <itunes:summary>Thirty-Fifth Letter — The Devotions of Rome and the Campaign for Infallibility</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/42-Thirty-Fifth-Letter-The-Devotions-of-Rome-and-the-Campaign-for-Infallibility.mp3" length="6499297" type="audio/mpeg"/>
+    <guid isPermaLink="false">07bf1ccf-4c5b-53d6-a30a-1992732f0009</guid>
+    <pubDate>Mon, 28 Dec 2026 17:00:00 +0000</pubDate>
+    <itunes:duration>0:15:16</itunes:duration>
+    <itunes:episode>42</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>43. Thirty-Sixth Letter — The Plot to Carry the Dogma by Acclamation Foiled</title>
+    <description>Thirty-Sixth Letter — The Plot to Carry the Dogma by Acclamation Foiled</description>
+    <itunes:summary>Thirty-Sixth Letter — The Plot to Carry the Dogma by Acclamation Foiled</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/43-Thirty-Sixth-Letter-The-Plot-to-Carry-the-Dogma-by-Acclamation-Foiled.mp3" length="5219140" type="audio/mpeg"/>
+    <guid isPermaLink="false">a7db0e64-3e4d-5dac-86d3-439150e62a5b</guid>
+    <pubDate>Mon, 28 Dec 2026 18:00:00 +0000</pubDate>
+    <itunes:duration>0:11:43</itunes:duration>
+    <itunes:episode>43</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>44. Thirty-Seventh Letter — The Constitution de Fide and the Weakness of the Opposition</title>
+    <description>Thirty-Seventh Letter — The Constitution de Fide and the Weakness of the Opposition</description>
+    <itunes:summary>Thirty-Seventh Letter — The Constitution de Fide and the Weakness of the Opposition</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/44-Thirty-Seventh-Letter-The-Constitution-de-Fide-and-the-Weakness-of-the-Opposition.mp3" length="6859523" type="audio/mpeg"/>
+    <guid isPermaLink="false">e70d9f68-1eaa-578e-8eca-dc3552bf0e5d</guid>
+    <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+    <itunes:duration>0:16:16</itunes:duration>
+    <itunes:episode>44</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>45. Thirty-Eighth Letter — The Seizure of a Work Ascribed to Ketteler</title>
+    <description>Thirty-Eighth Letter — The Seizure of a Work Ascribed to Ketteler</description>
+    <itunes:summary>Thirty-Eighth Letter — The Seizure of a Work Ascribed to Ketteler</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/45-Thirty-Eighth-Letter-The-Seizure-of-a-Work-Ascribed-to-Ketteler.mp3" length="5612497" type="audio/mpeg"/>
+    <guid isPermaLink="false">f33661e1-ad1e-5511-b25e-46aae114f487</guid>
+    <pubDate>Mon, 28 Dec 2026 20:00:00 +0000</pubDate>
+    <itunes:duration>0:12:48</itunes:duration>
+    <itunes:episode>45</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>46. Thirty-Ninth Letter — The Papal Monitum and the Majority’s Petition</title>
+    <description>Thirty-Ninth Letter — The Papal Monitum and the Majority’s Petition</description>
+    <itunes:summary>Thirty-Ninth Letter — The Papal Monitum and the Majority’s Petition</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/46-Thirty-Ninth-Letter-The-Papal-Monitum-and-the-Majority-s-Petition.mp3" length="4340863" type="audio/mpeg"/>
+    <guid isPermaLink="false">4810cc4a-634c-5d4c-8795-d42a47901ccd</guid>
+    <pubDate>Mon, 28 Dec 2026 21:00:00 +0000</pubDate>
+    <itunes:duration>0:09:16</itunes:duration>
+    <itunes:episode>46</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>47. Fortieth Letter — Alterations in the Schema de Fide and the Notes of the Governments</title>
+    <description>Fortieth Letter — Alterations in the Schema de Fide and the Notes of the Governments</description>
+    <itunes:summary>Fortieth Letter — Alterations in the Schema de Fide and the Notes of the Governments</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/47-Fortieth-Letter-Alterations-in-the-Schema-de-Fide-and-the-Notes-of-the-Governments.mp3" length="4356176" type="audio/mpeg"/>
+    <guid isPermaLink="false">8cecdf75-8465-5c2e-b221-636d01fdf524</guid>
+    <pubDate>Mon, 28 Dec 2026 22:00:00 +0000</pubDate>
+    <itunes:duration>0:09:19</itunes:duration>
+    <itunes:episode>47</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>48. Forty-First Letter — The Constitution de Fide Passed and the Hopes of the Majority</title>
+    <description>Forty-First Letter — The Constitution de Fide Passed and the Hopes of the Majority</description>
+    <itunes:summary>Forty-First Letter — The Constitution de Fide Passed and the Hopes of the Majority</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/48-Forty-First-Letter-The-Constitution-de-Fide-Passed-and-the-Hopes-of-the-Majority.mp3" length="6048999" type="audio/mpeg"/>
+    <guid isPermaLink="false">789b7c88-7414-553d-b3cd-aad40d53960b</guid>
+    <pubDate>Mon, 28 Dec 2026 23:00:00 +0000</pubDate>
+    <itunes:duration>0:14:01</itunes:duration>
+    <itunes:episode>48</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>49. Forty-Second Letter — Rauscher’s Pamphlet and the Notes of the Governments</title>
+    <description>Forty-Second Letter — Rauscher’s Pamphlet and the Notes of the Governments</description>
+    <itunes:summary>Forty-Second Letter — Rauscher’s Pamphlet and the Notes of the Governments</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/49-Forty-Second-Letter-Rauscher-s-Pamphlet-and-the-Notes-of-the-Governments.mp3" length="5806533" type="audio/mpeg"/>
+    <guid isPermaLink="false">411d5b40-d2db-549e-87a0-ff05afaf2a17</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>0:13:20</itunes:duration>
+    <itunes:episode>49</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>50. Forty-Third Letter — The Pope’s Resolve to Define Infallibility</title>
+    <description>Forty-Third Letter — The Pope’s Resolve to Define Infallibility</description>
+    <itunes:summary>Forty-Third Letter — The Pope’s Resolve to Define Infallibility</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/50-Forty-Third-Letter-The-Pope-s-Resolve-to-Define-Infallibility.mp3" length="3330117" type="audio/mpeg"/>
+    <guid isPermaLink="false">29641d34-8d75-5cb1-ae75-99bb5f49296c</guid>
+    <pubDate>Tue, 29 Dec 2026 01:00:00 +0000</pubDate>
+    <itunes:duration>0:06:28</itunes:duration>
+    <itunes:episode>50</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>51. Forty-Fourth Letter — The Coming Debate on the New Dogma</title>
+    <description>Forty-Fourth Letter — The Coming Debate on the New Dogma</description>
+    <itunes:summary>Forty-Fourth Letter — The Coming Debate on the New Dogma</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/51-Forty-Fourth-Letter-The-Coming-Debate-on-the-New-Dogma.mp3" length="7049306" type="audio/mpeg"/>
+    <guid isPermaLink="false">dd0a9dae-d6c6-51f7-b86a-c5f29cf85698</guid>
+    <pubDate>Tue, 29 Dec 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>0:16:47</itunes:duration>
+    <itunes:episode>51</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>52. Forty-Fifth Letter — The Little Catechism and the Pope’s Hopes for Infallibility</title>
+    <description>Forty-Fifth Letter — The Little Catechism and the Pope’s Hopes for Infallibility</description>
+    <itunes:summary>Forty-Fifth Letter — The Little Catechism and the Pope’s Hopes for Infallibility</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/52-Forty-Fifth-Letter-The-Little-Catechism-and-the-Pope-s-Hopes-for-Infallibility.mp3" length="5301032" type="audio/mpeg"/>
+    <guid isPermaLink="false">809b5088-cf84-5158-837f-3699bda4796b</guid>
+    <pubDate>Tue, 29 Dec 2026 03:00:00 +0000</pubDate>
+    <itunes:duration>0:11:56</itunes:duration>
+    <itunes:episode>52</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>53. Forty-Sixth Letter — The Debate on the Schema de Primatu Begins</title>
+    <description>Forty-Sixth Letter — The Debate on the Schema de Primatu Begins</description>
+    <itunes:summary>Forty-Sixth Letter — The Debate on the Schema de Primatu Begins</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/53-Forty-Sixth-Letter-The-Debate-on-the-Schema-de-Primatu-Begins.mp3" length="3342657" type="audio/mpeg"/>
+    <guid isPermaLink="false">3ba6341d-f790-5253-adee-37699081c275</guid>
+    <pubDate>Tue, 29 Dec 2026 04:00:00 +0000</pubDate>
+    <itunes:duration>0:06:30</itunes:duration>
+    <itunes:episode>53</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>54. Forty-Seventh Letter — The Strength of the Opposition and the Papal Party</title>
+    <description>Forty-Seventh Letter — The Strength of the Opposition and the Papal Party</description>
+    <itunes:summary>Forty-Seventh Letter — The Strength of the Opposition and the Papal Party</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/54-Forty-Seventh-Letter-The-Strength-of-the-Opposition-and-the-Papal-Party.mp3" length="3290353" type="audio/mpeg"/>
+    <guid isPermaLink="false">c00ac8dd-4bc2-56ca-b7af-f7ecf06e5b10</guid>
+    <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
+    <itunes:duration>0:06:21</itunes:duration>
+    <itunes:episode>54</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>55. Forty-Eighth Letter — The Progress of the Debate on Infallibility</title>
+    <description>Forty-Eighth Letter — The Progress of the Debate on Infallibility</description>
+    <itunes:summary>Forty-Eighth Letter — The Progress of the Debate on Infallibility</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/55-Forty-Eighth-Letter-The-Progress-of-the-Debate-on-Infallibility.mp3" length="5533938" type="audio/mpeg"/>
+    <guid isPermaLink="false">5fc29366-2a49-59b9-ad9c-9b44cdf3dcaa</guid>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+    <itunes:duration>0:12:35</itunes:duration>
+    <itunes:episode>55</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>56. Forty-Ninth Letter — The Superiority of the Opposition and Daru’s Note</title>
+    <description>Forty-Ninth Letter — The Superiority of the Opposition and Daru’s Note</description>
+    <itunes:summary>Forty-Ninth Letter — The Superiority of the Opposition and Daru’s Note</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/56-Forty-Ninth-Letter-The-Superiority-of-the-Opposition-and-Daru-s-Note.mp3" length="6878812" type="audio/mpeg"/>
+    <guid isPermaLink="false">b73fda7a-f802-5107-b5ec-1f37ffbd8eff</guid>
+    <pubDate>Tue, 29 Dec 2026 07:00:00 +0000</pubDate>
+    <itunes:duration>0:16:19</itunes:duration>
+    <itunes:episode>56</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>57. Fiftieth Letter — Manning, Ketteler, and the Deficit of the Papal Treasury</title>
+    <description>Fiftieth Letter — Manning, Ketteler, and the Deficit of the Papal Treasury</description>
+    <itunes:summary>Fiftieth Letter — Manning, Ketteler, and the Deficit of the Papal Treasury</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/57-Fiftieth-Letter-Manning-Ketteler-and-the-Deficit-of-the-Papal-Treasury.mp3" length="5006966" type="audio/mpeg"/>
+    <guid isPermaLink="false">b80de181-efa2-5de0-b845-7df3404a3d66</guid>
+    <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+    <itunes:duration>0:11:07</itunes:duration>
+    <itunes:episode>57</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>58. Fifty-First Letter — Ketteler, Manning, and Clifford in the Debate</title>
+    <description>Fifty-First Letter — Ketteler, Manning, and Clifford in the Debate</description>
+    <itunes:summary>Fifty-First Letter — Ketteler, Manning, and Clifford in the Debate</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/58-Fifty-First-Letter-Ketteler-Manning-and-Clifford-in-the-Debate.mp3" length="8289109" type="audio/mpeg"/>
+    <guid isPermaLink="false">5b8114bf-0dd5-5c03-a3a9-e5c80791a768</guid>
+    <pubDate>Tue, 29 Dec 2026 09:00:00 +0000</pubDate>
+    <itunes:duration>0:20:14</itunes:duration>
+    <itunes:episode>58</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>59. Fifty-Second Letter — Strossmayer, Maret, and the Violent Close of the Debate</title>
+    <description>Fifty-Second Letter — Strossmayer, Maret, and the Violent Close of the Debate</description>
+    <itunes:summary>Fifty-Second Letter — Strossmayer, Maret, and the Violent Close of the Debate</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/59-Fifty-Second-Letter-Strossmayer-Maret-and-the-Violent-Close-of-the-Debate.mp3" length="8467869" type="audio/mpeg"/>
+    <guid isPermaLink="false">7dd46d9c-7aaa-5888-944c-ccd6802d76e8</guid>
+    <pubDate>Tue, 29 Dec 2026 10:00:00 +0000</pubDate>
+    <itunes:duration>0:20:43</itunes:duration>
+    <itunes:episode>59</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>60. Fifty-Third Letter — The International Meeting at Cardinal Rauscher’s</title>
+    <description>Fifty-Third Letter — The International Meeting at Cardinal Rauscher’s</description>
+    <itunes:summary>Fifty-Third Letter — The International Meeting at Cardinal Rauscher’s</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/60-Fifty-Third-Letter-The-International-Meeting-at-Cardinal-Rauscher-s.mp3" length="2225121" type="audio/mpeg"/>
+    <guid isPermaLink="false">ff1a7fc4-703e-5115-b142-e9318fdcb371</guid>
+    <pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
+    <itunes:duration>0:03:24</itunes:duration>
+    <itunes:episode>60</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>61. Fifty-Fourth Letter — The Close of the General Debate</title>
+    <description>Fifty-Fourth Letter — The Close of the General Debate</description>
+    <itunes:summary>Fifty-Fourth Letter — The Close of the General Debate</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/61-Fifty-Fourth-Letter-The-Close-of-the-General-Debate.mp3" length="6285914" type="audio/mpeg"/>
+    <guid isPermaLink="false">dcb5e83f-392f-53c3-a5ef-ef01c927fc5a</guid>
+    <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>0:14:40</itunes:duration>
+    <itunes:episode>61</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>62. Fifty-Fifth Letter — The Violence of the Majority and the Chapters of the Schema</title>
+    <description>Fifty-Fifth Letter — The Violence of the Majority and the Chapters of the Schema</description>
+    <itunes:summary>Fifty-Fifth Letter — The Violence of the Majority and the Chapters of the Schema</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/62-Fifty-Fifth-Letter-The-Violence-of-the-Majority-and-the-Chapters-of-the-Schema.mp3" length="3246980" type="audio/mpeg"/>
+    <guid isPermaLink="false">258f3496-1244-5a5c-b0a8-4dc7e73d73c0</guid>
+    <pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
+    <itunes:duration>0:06:14</itunes:duration>
+    <itunes:episode>62</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>63. Fifty-Sixth Letter — The Retrospective Force and Consequences of the New Dogma</title>
+    <description>Fifty-Sixth Letter — The Retrospective Force and Consequences of the New Dogma</description>
+    <itunes:summary>Fifty-Sixth Letter — The Retrospective Force and Consequences of the New Dogma</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/63-Fifty-Sixth-Letter-The-Retrospective-Force-and-Consequences-of-the-New-Dogma.mp3" length="9235871" type="audio/mpeg"/>
+    <guid isPermaLink="false">9dbe0eff-52c4-5e3f-99eb-4853b7792e5e</guid>
+    <pubDate>Tue, 29 Dec 2026 14:00:00 +0000</pubDate>
+    <itunes:duration>0:22:51</itunes:duration>
+    <itunes:episode>63</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>64. Fifty-Seventh Letter — Theiner’s Dismissal and the Third Chapter of the Schema</title>
+    <description>Fifty-Seventh Letter — Theiner’s Dismissal and the Third Chapter of the Schema</description>
+    <itunes:summary>Fifty-Seventh Letter — Theiner’s Dismissal and the Third Chapter of the Schema</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/64-Fifty-Seventh-Letter-Theiner-s-Dismissal-and-the-Third-Chapter-of-the-Schema.mp3" length="8549313" type="audio/mpeg"/>
+    <guid isPermaLink="false">dac303a6-d478-5dc0-b4e0-9751b589ff3d</guid>
+    <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
+    <itunes:duration>0:20:57</itunes:duration>
+    <itunes:episode>64</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>65. Fifty-Eighth Letter — Cardinal Guidi’s Speech against Infallibility</title>
+    <description>Fifty-Eighth Letter — Cardinal Guidi’s Speech against Infallibility</description>
+    <itunes:summary>Fifty-Eighth Letter — Cardinal Guidi’s Speech against Infallibility</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/65-Fifty-Eighth-Letter-Cardinal-Guidi-s-Speech-against-Infallibility.mp3" length="4707277" type="audio/mpeg"/>
+    <guid isPermaLink="false">53962fbb-1378-5be8-9885-c526d1f35358</guid>
+    <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
+    <itunes:duration>0:10:17</itunes:duration>
+    <itunes:episode>65</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>66. Fifty-Ninth Letter — Votes on the Preamble and the Minority’s Plea for Prorogation</title>
+    <description>Fifty-Ninth Letter — Votes on the Preamble and the Minority’s Plea for Prorogation</description>
+    <itunes:summary>Fifty-Ninth Letter — Votes on the Preamble and the Minority’s Plea for Prorogation</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/66-Fifty-Ninth-Letter-Votes-on-the-Preamble-and-the-Minority-s-Plea-for-Prorogation.mp3" length="8801429" type="audio/mpeg"/>
+    <guid isPermaLink="false">3971c808-4ad0-5cbc-8694-04dc36ac6e21</guid>
+    <pubDate>Tue, 29 Dec 2026 17:00:00 +0000</pubDate>
+    <itunes:duration>0:21:39</itunes:duration>
+    <itunes:episode>66</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>67. Sixtieth Letter — The Call for Reform and Kenrick’s Pamphlet</title>
+    <description>Sixtieth Letter — The Call for Reform and Kenrick’s Pamphlet</description>
+    <itunes:summary>Sixtieth Letter — The Call for Reform and Kenrick’s Pamphlet</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/67-Sixtieth-Letter-The-Call-for-Reform-and-Kenrick-s-Pamphlet.mp3" length="7727368" type="audio/mpeg"/>
+    <guid isPermaLink="false">d3231381-0317-5234-9f1d-84a497179701</guid>
+    <pubDate>Tue, 29 Dec 2026 18:00:00 +0000</pubDate>
+    <itunes:duration>0:18:40</itunes:duration>
+    <itunes:episode>67</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>68. Sixty-First Letter — Guidi’s Interview with the Pope</title>
+    <description>Sixty-First Letter — Guidi’s Interview with the Pope</description>
+    <itunes:summary>Sixty-First Letter — Guidi’s Interview with the Pope</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/68-Sixty-First-Letter-Guidi-s-Interview-with-the-Pope.mp3" length="10057295" type="audio/mpeg"/>
+    <guid isPermaLink="false">4758ff56-f1af-5e97-b298-84a983471e01</guid>
+    <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+    <itunes:duration>0:25:08</itunes:duration>
+    <itunes:episode>68</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>69. Sixty-Second Letter — The Heat, the Proceedings against Guidi, and the Refused Prorogation</title>
+    <description>Sixty-Second Letter — The Heat, the Proceedings against Guidi, and the Refused Prorogation</description>
+    <itunes:summary>Sixty-Second Letter — The Heat, the Proceedings against Guidi, and the Refused Prorogation</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/69-Sixty-Second-Letter-The-Heat-the-Proceedings-against-Guidi-and-the-Refused-Prorogation.mp3" length="5827321" type="audio/mpeg"/>
+    <guid isPermaLink="false">0f696ca1-12e4-58d4-acda-9b04afe15698</guid>
+    <pubDate>Tue, 29 Dec 2026 20:00:00 +0000</pubDate>
+    <itunes:duration>0:13:24</itunes:duration>
+    <itunes:episode>69</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>70. Sixty-Third Letter — The Pope’s Remark on the Bishops and Further Speeches</title>
+    <description>Sixty-Third Letter — The Pope’s Remark on the Bishops and Further Speeches</description>
+    <itunes:summary>Sixty-Third Letter — The Pope’s Remark on the Bishops and Further Speeches</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/70-Sixty-Third-Letter-The-Pope-s-Remark-on-the-Bishops-and-Further-Speeches.mp3" length="3806679" type="audio/mpeg"/>
+    <guid isPermaLink="false">de1445d2-d1a4-58b9-912f-98d6df4387ab</guid>
+    <pubDate>Tue, 29 Dec 2026 21:00:00 +0000</pubDate>
+    <itunes:duration>0:07:47</itunes:duration>
+    <itunes:episode>70</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>71. Sixty-Fourth Letter — The Minority Abandons Hope and the Debate Is Closed</title>
+    <description>Sixty-Fourth Letter — The Minority Abandons Hope and the Debate Is Closed</description>
+    <itunes:summary>Sixty-Fourth Letter — The Minority Abandons Hope and the Debate Is Closed</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/71-Sixty-Fourth-Letter-The-Minority-Abandons-Hope-and-the-Debate-Is-Closed.mp3" length="5234135" type="audio/mpeg"/>
+    <guid isPermaLink="false">1192478b-cdcd-5dde-b491-b753c86d2e1a</guid>
+    <pubDate>Tue, 29 Dec 2026 22:00:00 +0000</pubDate>
+    <itunes:duration>0:11:45</itunes:duration>
+    <itunes:episode>71</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>72. Sixty-Fifth Letter — The Continued Debate and Darboy’s Protest</title>
+    <description>Sixty-Fifth Letter — The Continued Debate and Darboy’s Protest</description>
+    <itunes:summary>Sixty-Fifth Letter — The Continued Debate and Darboy’s Protest</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/72-Sixty-Fifth-Letter-The-Continued-Debate-and-Darboy-s-Protest.mp3" length="4212853" type="audio/mpeg"/>
+    <guid isPermaLink="false">8678b6cc-3d4d-58ad-bd3c-c5bb0ecfb74a</guid>
+    <pubDate>Tue, 29 Dec 2026 23:00:00 +0000</pubDate>
+    <itunes:duration>0:08:55</itunes:duration>
+    <itunes:episode>72</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>73. Sixty-Sixth Letter — The State of the Opposition and the Voting of July 13</title>
+    <description>Sixty-Sixth Letter — The State of the Opposition and the Voting of July 13</description>
+    <itunes:summary>Sixty-Sixth Letter — The State of the Opposition and the Voting of July 13</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/73-Sixty-Sixth-Letter-The-State-of-the-Opposition-and-the-Voting-of-July-13.mp3" length="11357230" type="audio/mpeg"/>
+    <guid isPermaLink="false">4cd11d8f-cf87-591d-aa7f-348177b5180c</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>0:28:45</itunes:duration>
+    <itunes:episode>73</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>74. Sixty-Seventh Letter — The Attempt to Outwit the Council</title>
+    <description>Sixty-Seventh Letter — The Attempt to Outwit the Council</description>
+    <itunes:summary>Sixty-Seventh Letter — The Attempt to Outwit the Council</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/74-Sixty-Seventh-Letter-The-Attempt-to-Outwit-the-Council.mp3" length="5303002" type="audio/mpeg"/>
+    <guid isPermaLink="false">6c8b3303-0d5d-5ee2-b885-365c5de0a361</guid>
+    <pubDate>Wed, 30 Dec 2026 01:00:00 +0000</pubDate>
+    <itunes:duration>0:11:56</itunes:duration>
+    <itunes:episode>74</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>75. Sixty-Eighth Letter — The Departure and Protest of the Opposition Bishops</title>
+    <description>Sixty-Eighth Letter — The Departure and Protest of the Opposition Bishops</description>
+    <itunes:summary>Sixty-Eighth Letter — The Departure and Protest of the Opposition Bishops</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/75-Sixty-Eighth-Letter-The-Departure-and-Protest-of-the-Opposition-Bishops.mp3" length="2495687" type="audio/mpeg"/>
+    <guid isPermaLink="false">e0eb298a-9a1e-5600-a146-3ef0440aff3b</guid>
+    <pubDate>Wed, 30 Dec 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>0:04:09</itunes:duration>
+    <itunes:episode>75</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>76. Sixty-Ninth Letter — The Session of July 18 and the Promulgation of the Dogma</title>
+    <description>Sixty-Ninth Letter — The Session of July 18 and the Promulgation of the Dogma</description>
+    <itunes:summary>Sixty-Ninth Letter — The Session of July 18 and the Promulgation of the Dogma</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/76-Sixty-Ninth-Letter-The-Session-of-July-18-and-the-Promulgation-of-the-Dogma.mp3" length="8742752" type="audio/mpeg"/>
+    <guid isPermaLink="false">9cf8065b-64d8-57e0-9087-37a3753768f0</guid>
+    <pubDate>Wed, 30 Dec 2026 03:00:00 +0000</pubDate>
+    <itunes:duration>0:21:29</itunes:duration>
+    <itunes:episode>76</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>77. Appendix I — Archbishop Darboy’s Speech of May 20 on the Schema de Ecclesia</title>
+    <description>Appendix I — Archbishop Darboy’s Speech of May 20 on the Schema de Ecclesia</description>
+    <itunes:summary>Appendix I — Archbishop Darboy’s Speech of May 20 on the Schema de Ecclesia</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/77-Appendix-I-Archbishop-Darboy-s-Speech-of-May-20-on-the-Schema-de-Ecclesia.mp3" length="9023973" type="audio/mpeg"/>
+    <guid isPermaLink="false">2da9340f-88fe-5823-a771-0041589bafaa</guid>
+    <pubDate>Wed, 30 Dec 2026 04:00:00 +0000</pubDate>
+    <itunes:duration>0:22:16</itunes:duration>
+    <itunes:episode>77</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>78. Appendix II — Letters of Two French Bishops</title>
+    <description>Appendix II — Letters of Two French Bishops</description>
+    <itunes:summary>Appendix II — Letters of Two French Bishops</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/78-Appendix-II-Letters-of-Two-French-Bishops.mp3" length="4340815" type="audio/mpeg"/>
+    <guid isPermaLink="false">5494315c-b9ab-576d-b0f7-aa15a60c598a</guid>
+    <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
+    <itunes:duration>0:09:16</itunes:duration>
+    <itunes:episode>78</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>79. Appendix III — Difficulties of the Situation at Rome</title>
+    <description>Appendix III — Difficulties of the Situation at Rome</description>
+    <itunes:summary>Appendix III — Difficulties of the Situation at Rome</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/79-Appendix-III-Difficulties-of-the-Situation-at-Rome.mp3" length="5272003" type="audio/mpeg"/>
+    <guid isPermaLink="false">20d22e84-53e6-5f00-a16c-625cee619d45</guid>
+    <pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
+    <itunes:duration>0:11:51</itunes:duration>
+    <itunes:episode>79</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>80. Appendix IV — Letter of a French Bishop to Count Daru</title>
+    <description>Appendix IV — Letter of a French Bishop to Count Daru</description>
+    <itunes:summary>Appendix IV — Letter of a French Bishop to Count Daru</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/80-Appendix-IV-Letter-of-a-French-Bishop-to-Count-Daru.mp3" length="2696296" type="audio/mpeg"/>
+    <guid isPermaLink="false">05f155a4-4259-5835-b37d-fec495f6243b</guid>
+    <pubDate>Wed, 30 Dec 2026 07:00:00 +0000</pubDate>
+    <itunes:duration>0:04:42</itunes:duration>
+    <itunes:episode>80</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>81. Appendix V — Protest against Precipitating the Debate on Infallibility</title>
+    <description>Appendix V — Protest against Precipitating the Debate on Infallibility</description>
+    <itunes:summary>Appendix V — Protest against Precipitating the Debate on Infallibility</itunes:summary>
+    <enclosure url="https://recoveredpages.github.io/audiobooks/quirinus/81-Appendix-V-Protest-against-Precipitating-the-Debate-on-Infallibility.mp3" length="2326744" type="audio/mpeg"/>
+    <guid isPermaLink="false">4e1b7a23-4cb8-50f2-bea9-4acc4a1b074a</guid>
+    <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+    <itunes:duration>0:03:41</itunes:duration>
+    <itunes:episode>81</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>
